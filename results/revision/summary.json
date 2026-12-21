@@ -1,0 +1,167 @@
+{
+  "test": {
+    "no_memory": {
+      "n": 36,
+      "exact": 20,
+      "valid": 36,
+      "complete_blocks": 0,
+      "n_blocks": 6,
+      "by_order": {
+        "SRO": {
+          "n": 12,
+          "exact": 11
+        },
+        "RSO": {
+          "n": 12,
+          "exact": 0
+        },
+        "OSR": {
+          "n": 12,
+          "exact": 9
+        }
+      }
+    },
+    "old_note": {
+      "n": 36,
+      "exact": 20,
+      "valid": 36,
+      "complete_blocks": 0,
+      "n_blocks": 6,
+      "by_order": {
+        "SRO": {
+          "n": 12,
+          "exact": 12
+        },
+        "RSO": {
+          "n": 12,
+          "exact": 1
+        },
+        "OSR": {
+          "n": 12,
+          "exact": 7
+        }
+      }
+    },
+    "generic_revision": {
+      "n": 36,
+      "exact": 20,
+      "valid": 36,
+      "complete_blocks": 0,
+      "n_blocks": 6,
+      "by_order": {
+        "SRO": {
+          "n": 12,
+          "exact": 12
+        },
+        "RSO": {
+          "n": 12,
+          "exact": 1
+        },
+        "OSR": {
+          "n": 12,
+          "exact": 7
+        }
+      }
+    },
+    "contrastive_revision": {
+      "n": 36,
+      "exact": 21,
+      "valid": 36,
+      "complete_blocks": 0,
+      "n_blocks": 6,
+      "by_order": {
+        "SRO": {
+          "n": 12,
+          "exact": 11
+        },
+        "RSO": {
+          "n": 12,
+          "exact": 2
+        },
+        "OSR": {
+          "n": 12,
+          "exact": 8
+        }
+      }
+    }
+  },
+  "gate": {
+    "old": {
+      "n": 12,
+      "exact": 5,
+      "valid": 12,
+      "complete_blocks": 0,
+      "n_blocks": 2,
+      "by_order": {
+        "SRO": {
+          "n": 4,
+          "exact": 4
+        },
+        "RSO": {
+          "n": 4,
+          "exact": 1
+        },
+        "OSR": {
+          "n": 4,
+          "exact": 0
+        }
+      }
+    },
+    "generic": {
+      "n": 12,
+      "exact": 5,
+      "valid": 12,
+      "complete_blocks": 0,
+      "n_blocks": 2,
+      "by_order": {
+        "SRO": {
+          "n": 4,
+          "exact": 4
+        },
+        "RSO": {
+          "n": 4,
+          "exact": 1
+        },
+        "OSR": {
+          "n": 4,
+          "exact": 0
+        }
+      }
+    },
+    "contrastive": {
+      "n": 12,
+      "exact": 6,
+      "valid": 12,
+      "complete_blocks": 0,
+      "n_blocks": 2,
+      "by_order": {
+        "SRO": {
+          "n": 4,
+          "exact": 4
+        },
+        "RSO": {
+          "n": 4,
+          "exact": 2
+        },
+        "OSR": {
+          "n": 4,
+          "exact": 0
+        }
+      }
+    }
+  },
+  "accepted": {
+    "generic": false,
+    "contrastive": true
+  },
+  "candidate_changed": {
+    "generic": false,
+    "contrastive": true
+  },
+  "actual_calls": 146,
+  "cache_hits": 48,
+  "paired_contrastive_vs_generic": {
+    "improved": 4,
+    "regressed": 3
+  }
+}

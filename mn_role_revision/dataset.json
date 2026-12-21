@@ -1,0 +1,1028 @@
+{
+  "challenge": [
+    {
+      "id": "challenge-0-0-0-SRO",
+      "block": "challenge-0-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Дорж Болдод захидал өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Дорж",
+        "B": "Болдод",
+        "C": "захидал"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-0-RSO",
+      "block": "challenge-0-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Болдод Дорж захидал өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Болдод",
+        "B": "Дорж",
+        "C": "захидал"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-0-OSR",
+      "block": "challenge-0-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Захидлыг Дорж Болдод өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Захидлыг",
+        "B": "Дорж",
+        "C": "Болдод"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "challenge-0-0-1-SRO",
+      "block": "challenge-0-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Болд Доржид захидал өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Болд",
+        "B": "Доржид",
+        "C": "захидал"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-1-RSO",
+      "block": "challenge-0-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Доржид Болд захидал өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Доржид",
+        "B": "Болд",
+        "C": "захидал"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-1-OSR",
+      "block": "challenge-0-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Захидлыг Болд Доржид өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Захидлыг",
+        "B": "Болд",
+        "C": "Доржид"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "challenge-1-0-0-SRO",
+      "block": "challenge-1-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Туяа Сүрэнд дэвтэр явуулаагүй.",
+      "spans": {
+        "A": "Туяа",
+        "B": "Сүрэнд",
+        "C": "дэвтэр"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-0-RSO",
+      "block": "challenge-1-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Сүрэнд Туяа дэвтэр явуулаагүй.",
+      "spans": {
+        "A": "Сүрэнд",
+        "B": "Туяа",
+        "C": "дэвтэр"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-0-OSR",
+      "block": "challenge-1-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Дэвтрийг Туяа Сүрэнд явуулаагүй.",
+      "spans": {
+        "A": "Дэвтрийг",
+        "B": "Туяа",
+        "C": "Сүрэнд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "challenge-1-0-1-SRO",
+      "block": "challenge-1-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Сүрэн Туяад дэвтэр явуулаагүй.",
+      "spans": {
+        "A": "Сүрэн",
+        "B": "Туяад",
+        "C": "дэвтэр"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-1-RSO",
+      "block": "challenge-1-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Туяад Сүрэн дэвтэр явуулаагүй.",
+      "spans": {
+        "A": "Туяад",
+        "B": "Сүрэн",
+        "C": "дэвтэр"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-1-OSR",
+      "block": "challenge-1-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Дэвтрийг Сүрэн Туяад явуулаагүй.",
+      "spans": {
+        "A": "Дэвтрийг",
+        "B": "Сүрэн",
+        "C": "Туяад"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    }
+  ],
+  "gate": [
+    {
+      "id": "gate-2-0-0-SRO",
+      "block": "gate-2-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Билгүүн Баярт баримт үзүүлсэн.",
+      "spans": {
+        "A": "Билгүүн",
+        "B": "Баярт",
+        "C": "баримт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-2-0-0-RSO",
+      "block": "gate-2-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Баярт Билгүүн баримт үзүүлсэн.",
+      "spans": {
+        "A": "Баярт",
+        "B": "Билгүүн",
+        "C": "баримт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-2-0-0-OSR",
+      "block": "gate-2-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Баримтыг Билгүүн Баярт үзүүлсэн.",
+      "spans": {
+        "A": "Баримтыг",
+        "B": "Билгүүн",
+        "C": "Баярт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "gate-2-0-1-SRO",
+      "block": "gate-2-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Баяр Билгүүнд баримт үзүүлсэн.",
+      "spans": {
+        "A": "Баяр",
+        "B": "Билгүүнд",
+        "C": "баримт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-2-0-1-RSO",
+      "block": "gate-2-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Билгүүнд Баяр баримт үзүүлсэн.",
+      "spans": {
+        "A": "Билгүүнд",
+        "B": "Баяр",
+        "C": "баримт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-2-0-1-OSR",
+      "block": "gate-2-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Баримтыг Баяр Билгүүнд үзүүлсэн.",
+      "spans": {
+        "A": "Баримтыг",
+        "B": "Баяр",
+        "C": "Билгүүнд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "gate-3-0-0-SRO",
+      "block": "gate-3-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Тэмүүлэн Номинд карт илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Тэмүүлэн",
+        "B": "Номинд",
+        "C": "карт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-3-0-0-RSO",
+      "block": "gate-3-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Номинд Тэмүүлэн карт илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Номинд",
+        "B": "Тэмүүлэн",
+        "C": "карт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-3-0-0-OSR",
+      "block": "gate-3-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Картыг Тэмүүлэн Номинд илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Картыг",
+        "B": "Тэмүүлэн",
+        "C": "Номинд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "gate-3-0-1-SRO",
+      "block": "gate-3-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Номин Тэмүүлэнд карт илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Номин",
+        "B": "Тэмүүлэнд",
+        "C": "карт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-3-0-1-RSO",
+      "block": "gate-3-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Тэмүүлэнд Номин карт илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Тэмүүлэнд",
+        "B": "Номин",
+        "C": "карт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "gate-3-0-1-OSR",
+      "block": "gate-3-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Картыг Номин Тэмүүлэнд илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Картыг",
+        "B": "Номин",
+        "C": "Тэмүүлэнд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    }
+  ],
+  "test": [
+    {
+      "id": "test-4-0-0-SRO",
+      "block": "test-4-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Гэрэл Алтанд гэрэл зураг өгсөн.",
+      "spans": {
+        "A": "Гэрэл",
+        "B": "Алтанд",
+        "C": "гэрэл зураг"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-0-0-RSO",
+      "block": "test-4-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Алтанд Гэрэл гэрэл зураг өгсөн.",
+      "spans": {
+        "A": "Алтанд",
+        "B": "Гэрэл",
+        "C": "гэрэл зураг"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-0-0-OSR",
+      "block": "test-4-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Гэрэл зургийг Гэрэл Алтанд өгсөн.",
+      "spans": {
+        "A": "Гэрэл зургийг",
+        "B": "Гэрэл",
+        "C": "Алтанд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-4-0-1-SRO",
+      "block": "test-4-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Алтан Гэрэлд гэрэл зураг өгсөн.",
+      "spans": {
+        "A": "Алтан",
+        "B": "Гэрэлд",
+        "C": "гэрэл зураг"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-0-1-RSO",
+      "block": "test-4-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Гэрэлд Алтан гэрэл зураг өгсөн.",
+      "spans": {
+        "A": "Гэрэлд",
+        "B": "Алтан",
+        "C": "гэрэл зураг"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-0-1-OSR",
+      "block": "test-4-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Гэрэл зургийг Алтан Гэрэлд өгсөн.",
+      "spans": {
+        "A": "Гэрэл зургийг",
+        "B": "Алтан",
+        "C": "Гэрэлд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-4-1-0-SRO",
+      "block": "test-4-1",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Алтан Цэцэгт мэндчилгээ явуулаагүй.",
+      "spans": {
+        "A": "Алтан",
+        "B": "Цэцэгт",
+        "C": "мэндчилгээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-1-0-RSO",
+      "block": "test-4-1",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Цэцэгт Алтан мэндчилгээ явуулаагүй.",
+      "spans": {
+        "A": "Цэцэгт",
+        "B": "Алтан",
+        "C": "мэндчилгээ"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-1-0-OSR",
+      "block": "test-4-1",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Мэндчилгээг Алтан Цэцэгт явуулаагүй.",
+      "spans": {
+        "A": "Мэндчилгээг",
+        "B": "Алтан",
+        "C": "Цэцэгт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-4-1-1-SRO",
+      "block": "test-4-1",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Цэцэг Алтанд мэндчилгээ явуулаагүй.",
+      "spans": {
+        "A": "Цэцэг",
+        "B": "Алтанд",
+        "C": "мэндчилгээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-1-1-RSO",
+      "block": "test-4-1",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Алтанд Цэцэг мэндчилгээ явуулаагүй.",
+      "spans": {
+        "A": "Алтанд",
+        "B": "Цэцэг",
+        "C": "мэндчилгээ"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-4-1-1-OSR",
+      "block": "test-4-1",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Мэндчилгээг Цэцэг Алтанд явуулаагүй.",
+      "spans": {
+        "A": "Мэндчилгээг",
+        "B": "Цэцэг",
+        "C": "Алтанд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-5-0-0-SRO",
+      "block": "test-5-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Амар Уянгад тэмдэглэл явуулаагүй.",
+      "spans": {
+        "A": "Амар",
+        "B": "Уянгад",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-0-0-RSO",
+      "block": "test-5-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Уянгад Амар тэмдэглэл явуулаагүй.",
+      "spans": {
+        "A": "Уянгад",
+        "B": "Амар",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-0-0-OSR",
+      "block": "test-5-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Тэмдэглэлийг Амар Уянгад явуулаагүй.",
+      "spans": {
+        "A": "Тэмдэглэлийг",
+        "B": "Амар",
+        "C": "Уянгад"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-5-0-1-SRO",
+      "block": "test-5-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Уянга Амарт тэмдэглэл явуулаагүй.",
+      "spans": {
+        "A": "Уянга",
+        "B": "Амарт",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-0-1-RSO",
+      "block": "test-5-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Амарт Уянга тэмдэглэл явуулаагүй.",
+      "spans": {
+        "A": "Амарт",
+        "B": "Уянга",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-0-1-OSR",
+      "block": "test-5-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Тэмдэглэлийг Уянга Амарт явуулаагүй.",
+      "spans": {
+        "A": "Тэмдэглэлийг",
+        "B": "Уянга",
+        "C": "Амарт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-5-1-0-SRO",
+      "block": "test-5-1",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Амар Эрдэнэд гэрчилгээ үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Амар",
+        "B": "Эрдэнэд",
+        "C": "гэрчилгээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-1-0-RSO",
+      "block": "test-5-1",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Эрдэнэд Амар гэрчилгээ үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Эрдэнэд",
+        "B": "Амар",
+        "C": "гэрчилгээ"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-1-0-OSR",
+      "block": "test-5-1",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Гэрчилгээг Амар Эрдэнэд үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Гэрчилгээг",
+        "B": "Амар",
+        "C": "Эрдэнэд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-5-1-1-SRO",
+      "block": "test-5-1",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Эрдэнэ Амарт гэрчилгээ үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Эрдэнэ",
+        "B": "Амарт",
+        "C": "гэрчилгээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-1-1-RSO",
+      "block": "test-5-1",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Амарт Эрдэнэ гэрчилгээ үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Амарт",
+        "B": "Эрдэнэ",
+        "C": "гэрчилгээ"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-5-1-1-OSR",
+      "block": "test-5-1",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Гэрчилгээг Эрдэнэ Амарт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Гэрчилгээг",
+        "B": "Эрдэнэ",
+        "C": "Амарт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-6-0-0-SRO",
+      "block": "test-6-0",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Солонго Төгөлдөрт хүснэгт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Солонго",
+        "B": "Төгөлдөрт",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-0-0-RSO",
+      "block": "test-6-0",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Төгөлдөрт Солонго хүснэгт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Төгөлдөрт",
+        "B": "Солонго",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-0-0-OSR",
+      "block": "test-6-0",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Хүснэгтийг Солонго Төгөлдөрт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Хүснэгтийг",
+        "B": "Солонго",
+        "C": "Төгөлдөрт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-6-0-1-SRO",
+      "block": "test-6-0",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Төгөлдөр Солонгод хүснэгт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Төгөлдөр",
+        "B": "Солонгод",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-0-1-RSO",
+      "block": "test-6-0",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Солонгод Төгөлдөр хүснэгт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Солонгод",
+        "B": "Төгөлдөр",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-0-1-OSR",
+      "block": "test-6-0",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Хүснэгтийг Төгөлдөр Солонгод үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Хүснэгтийг",
+        "B": "Төгөлдөр",
+        "C": "Солонгод"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-6-1-0-SRO",
+      "block": "test-6-1",
+      "swap": 0,
+      "order": "SRO",
+      "sentence": "Солонго Мишээлд тайлан илгээгээгүй.",
+      "spans": {
+        "A": "Солонго",
+        "B": "Мишээлд",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-1-0-RSO",
+      "block": "test-6-1",
+      "swap": 0,
+      "order": "RSO",
+      "sentence": "Мишээлд Солонго тайлан илгээгээгүй.",
+      "spans": {
+        "A": "Мишээлд",
+        "B": "Солонго",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-1-0-OSR",
+      "block": "test-6-1",
+      "swap": 0,
+      "order": "OSR",
+      "sentence": "Тайланг Солонго Мишээлд илгээгээгүй.",
+      "spans": {
+        "A": "Тайланг",
+        "B": "Солонго",
+        "C": "Мишээлд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "test-6-1-1-SRO",
+      "block": "test-6-1",
+      "swap": 1,
+      "order": "SRO",
+      "sentence": "Мишээл Солонгод тайлан илгээгээгүй.",
+      "spans": {
+        "A": "Мишээл",
+        "B": "Солонгод",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-1-1-RSO",
+      "block": "test-6-1",
+      "swap": 1,
+      "order": "RSO",
+      "sentence": "Солонгод Мишээл тайлан илгээгээгүй.",
+      "spans": {
+        "A": "Солонгод",
+        "B": "Мишээл",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "test-6-1-1-OSR",
+      "block": "test-6-1",
+      "swap": 1,
+      "order": "OSR",
+      "sentence": "Тайланг Мишээл Солонгод илгээгээгүй.",
+      "spans": {
+        "A": "Тайланг",
+        "B": "Мишээл",
+        "C": "Солонгод"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    }
+  ]
+}

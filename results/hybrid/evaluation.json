@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "0-0-0-SRO-1",
+    "group": 0,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.4395445827394724,
+          "prompt_tokens": 169,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8655574168078601,
+          "prompt_tokens": 305,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.2333289170637727,
+          "prompt_tokens": 461,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.761892333161086,
+          "prompt_tokens": 1491,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7570137497968972,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6786504159681499,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "0-0-0-SRO-0",
+    "group": 0,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6854108343832195,
+          "prompt_tokens": 165,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.853471125010401,
+          "prompt_tokens": 301,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1844891249202192,
+          "prompt_tokens": 457,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.773022959008813,
+          "prompt_tokens": 1487,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7665036669932306,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.666644707787782,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "0-0-0-RSO-1",
+    "group": 0,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6866719159297645,
+          "prompt_tokens": 169,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8800990423187613,
+          "prompt_tokens": 305,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1672569583170116,
+          "prompt_tokens": 461,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.828801500145346,
+          "prompt_tokens": 1491,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7740909997373819,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6807350418530405,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "0-0-0-RSO-0",
+    "group": 0,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6837392090819776,
+          "prompt_tokens": 165,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8693718751892447,
+          "prompt_tokens": 301,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1788345840759575,
+          "prompt_tokens": 457,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7880706656724215,
+          "prompt_tokens": 1487,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7536242911592126,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6665128329768777,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "0-0-0-OSR-1",
+    "group": 0,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6657317918725312,
+          "prompt_tokens": 169,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8603926668874919,
+          "prompt_tokens": 305,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.161205249838531,
+          "prompt_tokens": 461,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7447447082959116,
+          "prompt_tokens": 1491,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.745665792375803,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6557008749805391,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "1-1-0-SRO-1",
+    "group": 1,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6611057920381427,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8489847090095282,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1587507501244545,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7412576670758426,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7450335421599448,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6567694582045078,
+          "prompt_tokens": 241,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "1-1-0-SRO-0",
+    "group": 1,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6542855422012508,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.847805957775563,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1588783329352736,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.74467554083094,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7466822499409318,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6574409171007574,
+          "prompt_tokens": 241,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "1-1-0-RSO-1",
+    "group": 1,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6621380411088467,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8487967499531806,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1575838751159608,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7419440001249313,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7477243328467011,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6567885410040617,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "1-1-0-RSO-0",
+    "group": 1,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6539938333444297,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.847262792289257,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.160722707863897,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.745197749696672,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7449135826900601,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6564376661553979,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "1-1-0-OSR-1",
+    "group": 1,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6590790841728449,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8463858752511442,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1573172910138965,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7410926669836044,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7443704586476088,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6552271670661867,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "2-0-1-SRO-1",
+    "group": 2,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6605058340355754,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8443665839731693,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1578122079372406,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.736782875377685,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7454770421609282,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6545789167284966,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "2-0-1-SRO-0",
+    "group": 2,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6520762499421835,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8447634587064385,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.156465332955122,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.736585750244558,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7598139168694615,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6551303747110069,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "2-0-1-RSO-1",
+    "group": 2,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6566587910056114,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8456052499823272,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1574313337914646,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7386426250450313,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7501306659542024,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6546693751588464,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "2-0-1-RSO-0",
+    "group": 2,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6506618331186473,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8462290000170469,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1572392089292407,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.736731874756515,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7482637078501284,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6551432083360851,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "2-0-1-OSR-1",
+    "group": 2,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6624421668238938,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8577893329784274,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1774331252090633,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7575482921674848,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7508645416237414,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.66837566671893,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "3-1-1-SRO-1",
+    "group": 3,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6645433339290321,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8456110409460962,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.157290041912347,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7379164160229266,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7459380412474275,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6551748337224126,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "3-1-1-SRO-0",
+    "group": 3,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6530633750371635,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8466670420020819,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.157305957749486,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.73714549979195,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7444524168968201,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6553215831518173,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "3-1-1-RSO-1",
+    "group": 3,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6559261670336127,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8461354579776525,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1566176670603454,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.738460916094482,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7467290423810482,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6566704171709716,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "3-1-1-RSO-0",
+    "group": 3,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6552370828576386,
+          "prompt_tokens": 171,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8441823343746364,
+          "prompt_tokens": 307,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.156626250129193,
+          "prompt_tokens": 463,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.738504874985665,
+          "prompt_tokens": 1493,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7414660421200097,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6548902080394328,
+          "prompt_tokens": 242,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "3-1-1-OSR-1",
+    "group": 3,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6633633337914944,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8452085829339921,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1566306659951806,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.736969250254333,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7534316247329116,
+          "prompt_tokens": 240,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6552214580588043,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "4-0-0-SRO-1",
+    "group": 4,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6600719159469008,
+          "prompt_tokens": 167,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8455372080206871,
+          "prompt_tokens": 303,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1579081672243774,
+          "prompt_tokens": 459,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7394824577495456,
+          "prompt_tokens": 1489,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7521037920378149,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.655247415881604,
+          "prompt_tokens": 238,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "4-0-0-SRO-0",
+    "group": 4,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.657873542048037,
+          "prompt_tokens": 163,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8474177909083664,
+          "prompt_tokens": 299,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.162781042046845,
+          "prompt_tokens": 455,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.737513749860227,
+          "prompt_tokens": 1485,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7576607498340309,
+          "prompt_tokens": 230,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6560012921690941,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "4-0-0-RSO-1",
+    "group": 4,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6580195827409625,
+          "prompt_tokens": 166,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8463523332029581,
+          "prompt_tokens": 302,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1578043340705335,
+          "prompt_tokens": 458,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7384929158724844,
+          "prompt_tokens": 1488,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7504717498086393,
+          "prompt_tokens": 233,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6560964160598814,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "4-0-0-RSO-0",
+    "group": 4,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.604418792296201,
+          "prompt_tokens": 162,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8472443325445056,
+          "prompt_tokens": 298,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.164988124743104,
+          "prompt_tokens": 454,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.737863374873996,
+          "prompt_tokens": 1484,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7616656660102308,
+          "prompt_tokens": 229,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6555246668867767,
+          "prompt_tokens": 233,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "4-0-0-OSR-1",
+    "group": 4,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "C",
+          "theme": "B"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6578910830430686,
+          "prompt_tokens": 166,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8484933329746127,
+          "prompt_tokens": 302,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1638121660798788,
+          "prompt_tokens": 458,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7400380834005773,
+          "prompt_tokens": 1488,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7624566247686744,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6591470837593079,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "5-1-0-SRO-1",
+    "group": 5,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6635900000110269,
+          "prompt_tokens": 166,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8482651668600738,
+          "prompt_tokens": 302,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1623870423063636,
+          "prompt_tokens": 458,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7454300420358777,
+          "prompt_tokens": 1488,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7760111251845956,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6604937501251698,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "5-1-0-SRO-0",
+    "group": 5,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6612082496285439,
+          "prompt_tokens": 163,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8497535833157599,
+          "prompt_tokens": 299,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1702357497997582,
+          "prompt_tokens": 455,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.757592833135277,
+          "prompt_tokens": 1485,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7534794588573277,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6670653750188649,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "5-1-0-RSO-1",
+    "group": 5,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6717675407417119,
+          "prompt_tokens": 166,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8529564579948783,
+          "prompt_tokens": 302,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1644121673889458,
+          "prompt_tokens": 458,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7646092921495438,
+          "prompt_tokens": 1488,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7621460417285562,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6588986250571907,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "5-1-0-RSO-0",
+    "group": 5,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6601252909749746,
+          "prompt_tokens": 163,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8484105826355517,
+          "prompt_tokens": 299,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1702892500907183,
+          "prompt_tokens": 455,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.763257041107863,
+          "prompt_tokens": 1485,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.763256374746561,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.658518916927278,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "5-1-0-OSR-1",
+    "group": 5,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6636524158529937,
+          "prompt_tokens": 167,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8475600001402199,
+          "prompt_tokens": 303,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1624641669914126,
+          "prompt_tokens": 459,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7574788331985474,
+          "prompt_tokens": 1489,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8386340001598,
+          "prompt_tokens": 234,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6594045832753181,
+          "prompt_tokens": 238,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "6-0-1-SRO-1",
+    "group": 6,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7292273752391338,
+          "prompt_tokens": 177,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8506358340382576,
+          "prompt_tokens": 313,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.162383332848549,
+          "prompt_tokens": 469,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7633245829492807,
+          "prompt_tokens": 1499,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.0271298331208527,
+          "prompt_tokens": 248,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6697981245815754,
+          "prompt_tokens": 248,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "6-0-1-SRO-0",
+    "group": 6,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6665712092071772,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8527562906965613,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1653547091409564,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7405715421773493,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8049108753912151,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6603765832260251,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "6-0-1-RSO-1",
+    "group": 6,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7380555421113968,
+          "prompt_tokens": 177,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8494127918966115,
+          "prompt_tokens": 313,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1602033339440823,
+          "prompt_tokens": 469,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.738983541727066,
+          "prompt_tokens": 1499,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7538322918117046,
+          "prompt_tokens": 248,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6602820418775082,
+          "prompt_tokens": 248,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "6-0-1-RSO-0",
+    "group": 6,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6622234582901001,
+          "prompt_tokens": 173,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8497642083093524,
+          "prompt_tokens": 309,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1611213749274611,
+          "prompt_tokens": 465,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.738448250107467,
+          "prompt_tokens": 1495,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7583087082020938,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6576402909122407,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "6-0-1-OSR-1",
+    "group": 6,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.734658167231828,
+          "prompt_tokens": 177,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8479224173352122,
+          "prompt_tokens": 313,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1607118332758546,
+          "prompt_tokens": 469,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.7397555420175195,
+          "prompt_tokens": 1499,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8005257919430733,
+          "prompt_tokens": 244,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6588409580290318,
+          "prompt_tokens": 248,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "7-1-1-SRO-1",
+    "group": 7,
+    "order": "SRO",
+    "marked": true,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6744184587150812,
+          "prompt_tokens": 166,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8471568748354912,
+          "prompt_tokens": 302,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1603359594009817,
+          "prompt_tokens": 458,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.735550499986857,
+          "prompt_tokens": 1488,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7666779584251344,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6594357080757618,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "7-1-1-SRO-0",
+    "group": 7,
+    "order": "SRO",
+    "marked": false,
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6049954579211771,
+          "prompt_tokens": 162,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8573887920938432,
+          "prompt_tokens": 298,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1631358750164509,
+          "prompt_tokens": 454,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.734391374979168,
+          "prompt_tokens": 1484,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7673766249790788,
+          "prompt_tokens": 233,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6571424999274313,
+          "prompt_tokens": 233,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "7-1-1-RSO-1",
+    "group": 7,
+    "order": "RSO",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6785209579393268,
+          "prompt_tokens": 165,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8595966673456132,
+          "prompt_tokens": 301,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.1658177501522005,
+          "prompt_tokens": 457,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.8080774997361004,
+          "prompt_tokens": 1487,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7901416248641908,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6881899582222104,
+          "prompt_tokens": 236,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "7-1-1-RSO-0",
+    "group": 7,
+    "order": "RSO",
+    "marked": false,
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6691706250421703,
+          "prompt_tokens": 161,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.9742369162850082,
+          "prompt_tokens": 297,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.3191346665844321,
+          "prompt_tokens": 453,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 2.916579832788557,
+          "prompt_tokens": 1483,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.7867829157039523,
+          "prompt_tokens": 232,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.6620832090266049,
+          "prompt_tokens": 232,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  },
+  {
+    "id": "7-1-1-OSR-1",
+    "group": 7,
+    "order": "OSR",
+    "marked": true,
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    },
+    "arms": {
+      "qwen_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.8893430409952998,
+          "prompt_tokens": 166,
+          "output_tokens": 24
+        }
+      },
+      "qwen_prior_note": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.9080919581465423,
+          "prompt_tokens": 302,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 1.3580096657387912,
+          "prompt_tokens": 458,
+          "output_tokens": 24
+        }
+      },
+      "qwen_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 3.0010230001062155,
+          "prompt_tokens": 1488,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.822162417229265,
+          "prompt_tokens": 233,
+          "output_tokens": 24
+        }
+      },
+      "hybrid_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {
+          "seconds": 0.9176260000094771,
+          "prompt_tokens": 237,
+          "output_tokens": 24
+        }
+      },
+      "structured_initial": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correct": 0,
+        "valid": true,
+        "metrics": {}
+      },
+      "structured_updated": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correct": 1,
+        "valid": true,
+        "metrics": {}
+      }
+    }
+  }
+]

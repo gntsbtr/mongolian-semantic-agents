@@ -1,0 +1,85 @@
+{
+  "note": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+  "source_feedback": [
+    {
+      "input": {
+        "sentence": "Болд Сараад ном өгсөн.",
+        "candidate_spans": {
+          "A": "Болд",
+          "B": "Сараад",
+          "C": "ном"
+        }
+      },
+      "attempt": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "correction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "input": {
+        "sentence": "Болдод Бат ном явуулсан.",
+        "candidate_spans": {
+          "A": "Болдод",
+          "B": "Бат",
+          "C": "ном"
+        }
+      },
+      "attempt": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "correction": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "input": {
+        "sentence": "Бат Сараад ном өгсөн.",
+        "candidate_spans": {
+          "A": "Бат",
+          "B": "Сараад",
+          "C": "ном"
+        }
+      },
+      "attempt": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "correction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "input": {
+        "sentence": "Болдод Дорж захидал явуулсан.",
+        "candidate_spans": {
+          "A": "Болдод",
+          "B": "Дорж",
+          "C": "захидал"
+        }
+      },
+      "attempt": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      },
+      "correction": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    }
+  ]
+}

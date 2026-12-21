@@ -1,0 +1,1258 @@
+{
+  "prior": {
+    "note": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "source_feedback": [
+      {
+        "input": {
+          "sentence": "Болд Сараад ном өгсөн.",
+          "candidate_spans": {
+            "A": "Болд",
+            "B": "Сараад",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Болдод Бат ном явуулсан.",
+          "candidate_spans": {
+            "A": "Болдод",
+            "B": "Бат",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Бат Сараад ном өгсөн.",
+          "candidate_spans": {
+            "A": "Бат",
+            "B": "Сараад",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Болдод Дорж захидал явуулсан.",
+          "candidate_spans": {
+            "A": "Болдод",
+            "B": "Дорж",
+            "C": "захидал"
+          }
+        },
+        "attempt": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      }
+    ]
+  },
+  "challenge": [
+    {
+      "id": "challenge-0-0-0-SRO",
+      "block": "challenge-0-0",
+      "order": "SRO",
+      "swap": 0,
+      "input": {
+        "sentence": "Дорж Болдод захидал өгсөн байж магадгүй.",
+        "candidate_spans": {
+          "A": "Дорж",
+          "B": "Болдод",
+          "C": "захидал"
+        }
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-0-RSO",
+      "block": "challenge-0-0",
+      "order": "RSO",
+      "swap": 0,
+      "input": {
+        "sentence": "Болдод Дорж захидал өгсөн байж магадгүй.",
+        "candidate_spans": {
+          "A": "Болдод",
+          "B": "Дорж",
+          "C": "захидал"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-0-OSR",
+      "block": "challenge-0-0",
+      "order": "OSR",
+      "swap": 0,
+      "input": {
+        "sentence": "Захидлыг Дорж Болдод өгсөн байж магадгүй.",
+        "candidate_spans": {
+          "A": "Захидлыг",
+          "B": "Дорж",
+          "C": "Болдод"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      },
+      "prediction": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-1-SRO",
+      "block": "challenge-0-0",
+      "order": "SRO",
+      "swap": 1,
+      "input": {
+        "sentence": "Болд Доржид захидал өгсөн байж магадгүй.",
+        "candidate_spans": {
+          "A": "Болд",
+          "B": "Доржид",
+          "C": "захидал"
+        }
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-1-RSO",
+      "block": "challenge-0-0",
+      "order": "RSO",
+      "swap": 1,
+      "input": {
+        "sentence": "Доржид Болд захидал өгсөн байж магадгүй.",
+        "candidate_spans": {
+          "A": "Доржид",
+          "B": "Болд",
+          "C": "захидал"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-0-0-1-OSR",
+      "block": "challenge-0-0",
+      "order": "OSR",
+      "swap": 1,
+      "input": {
+        "sentence": "Захидлыг Болд Доржид өгсөн байж магадгүй.",
+        "candidate_spans": {
+          "A": "Захидлыг",
+          "B": "Болд",
+          "C": "Доржид"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      },
+      "prediction": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "challenge-1-0-0-SRO",
+      "block": "challenge-1-0",
+      "order": "SRO",
+      "swap": 0,
+      "input": {
+        "sentence": "Туяа Сүрэнд дэвтэр явуулаагүй.",
+        "candidate_spans": {
+          "A": "Туяа",
+          "B": "Сүрэнд",
+          "C": "дэвтэр"
+        }
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-0-RSO",
+      "block": "challenge-1-0",
+      "order": "RSO",
+      "swap": 0,
+      "input": {
+        "sentence": "Сүрэнд Туяа дэвтэр явуулаагүй.",
+        "candidate_spans": {
+          "A": "Сүрэнд",
+          "B": "Туяа",
+          "C": "дэвтэр"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-0-OSR",
+      "block": "challenge-1-0",
+      "order": "OSR",
+      "swap": 0,
+      "input": {
+        "sentence": "Дэвтрийг Туяа Сүрэнд явуулаагүй.",
+        "candidate_spans": {
+          "A": "Дэвтрийг",
+          "B": "Туяа",
+          "C": "Сүрэнд"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      },
+      "prediction": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      }
+    },
+    {
+      "id": "challenge-1-0-1-SRO",
+      "block": "challenge-1-0",
+      "order": "SRO",
+      "swap": 1,
+      "input": {
+        "sentence": "Сүрэн Туяад дэвтэр явуулаагүй.",
+        "candidate_spans": {
+          "A": "Сүрэн",
+          "B": "Туяад",
+          "C": "дэвтэр"
+        }
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-1-RSO",
+      "block": "challenge-1-0",
+      "order": "RSO",
+      "swap": 1,
+      "input": {
+        "sentence": "Туяад Сүрэн дэвтэр явуулаагүй.",
+        "candidate_spans": {
+          "A": "Туяад",
+          "B": "Сүрэн",
+          "C": "дэвтэр"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      },
+      "prediction": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C"
+      }
+    },
+    {
+      "id": "challenge-1-0-1-OSR",
+      "block": "challenge-1-0",
+      "order": "OSR",
+      "swap": 1,
+      "input": {
+        "sentence": "Дэвтрийг Сүрэн Туяад явуулаагүй.",
+        "candidate_spans": {
+          "A": "Дэвтрийг",
+          "B": "Сүрэн",
+          "C": "Туяад"
+        }
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A"
+      },
+      "prediction": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C"
+      }
+    }
+  ],
+  "candidates": {
+    "generic": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "contrastive": "Revise the old semantic role procedure using corrected minimal contrasts. Each group contains the same two people and object in different word orders and with reversed roles. Compare the forms assigned each role, identify what changed and what stayed constant, and express an actionable rule grounded in observable surface features that works even when the order changes. Avoid repeating definitions or memorizing label IDs, names, or complete sentences. Write only an English procedure at most 100 words."
+  },
+  "gates": {
+    "old": [
+      {
+        "id": "gate-2-0-0-SRO",
+        "block": "gate-2-0",
+        "order": "SRO",
+        "swap": 0,
+        "input": {
+          "sentence": "Билгүүн Баярт баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Билгүүн",
+            "B": "Баярт",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-0-RSO",
+        "block": "gate-2-0",
+        "order": "RSO",
+        "swap": 0,
+        "input": {
+          "sentence": "Баярт Билгүүн баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баярт",
+            "B": "Билгүүн",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-0-OSR",
+        "block": "gate-2-0",
+        "order": "OSR",
+        "swap": 0,
+        "input": {
+          "sentence": "Баримтыг Билгүүн Баярт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баримтыг",
+            "B": "Билгүүн",
+            "C": "Баярт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-SRO",
+        "block": "gate-2-0",
+        "order": "SRO",
+        "swap": 1,
+        "input": {
+          "sentence": "Баяр Билгүүнд баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баяр",
+            "B": "Билгүүнд",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-RSO",
+        "block": "gate-2-0",
+        "order": "RSO",
+        "swap": 1,
+        "input": {
+          "sentence": "Билгүүнд Баяр баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Билгүүнд",
+            "B": "Баяр",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-OSR",
+        "block": "gate-2-0",
+        "order": "OSR",
+        "swap": 1,
+        "input": {
+          "sentence": "Баримтыг Баяр Билгүүнд үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баримтыг",
+            "B": "Баяр",
+            "C": "Билгүүнд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-SRO",
+        "block": "gate-3-0",
+        "order": "SRO",
+        "swap": 0,
+        "input": {
+          "sentence": "Тэмүүлэн Номинд карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Тэмүүлэн",
+            "B": "Номинд",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-RSO",
+        "block": "gate-3-0",
+        "order": "RSO",
+        "swap": 0,
+        "input": {
+          "sentence": "Номинд Тэмүүлэн карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Номинд",
+            "B": "Тэмүүлэн",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-OSR",
+        "block": "gate-3-0",
+        "order": "OSR",
+        "swap": 0,
+        "input": {
+          "sentence": "Картыг Тэмүүлэн Номинд илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Картыг",
+            "B": "Тэмүүлэн",
+            "C": "Номинд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-SRO",
+        "block": "gate-3-0",
+        "order": "SRO",
+        "swap": 1,
+        "input": {
+          "sentence": "Номин Тэмүүлэнд карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Номин",
+            "B": "Тэмүүлэнд",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-RSO",
+        "block": "gate-3-0",
+        "order": "RSO",
+        "swap": 1,
+        "input": {
+          "sentence": "Тэмүүлэнд Номин карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Тэмүүлэнд",
+            "B": "Номин",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-OSR",
+        "block": "gate-3-0",
+        "order": "OSR",
+        "swap": 1,
+        "input": {
+          "sentence": "Картыг Номин Тэмүүлэнд илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Картыг",
+            "B": "Номин",
+            "C": "Тэмүүлэнд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      }
+    ],
+    "generic": [
+      {
+        "id": "gate-2-0-0-SRO",
+        "block": "gate-2-0",
+        "order": "SRO",
+        "swap": 0,
+        "input": {
+          "sentence": "Билгүүн Баярт баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Билгүүн",
+            "B": "Баярт",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-0-RSO",
+        "block": "gate-2-0",
+        "order": "RSO",
+        "swap": 0,
+        "input": {
+          "sentence": "Баярт Билгүүн баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баярт",
+            "B": "Билгүүн",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-0-OSR",
+        "block": "gate-2-0",
+        "order": "OSR",
+        "swap": 0,
+        "input": {
+          "sentence": "Баримтыг Билгүүн Баярт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баримтыг",
+            "B": "Билгүүн",
+            "C": "Баярт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-SRO",
+        "block": "gate-2-0",
+        "order": "SRO",
+        "swap": 1,
+        "input": {
+          "sentence": "Баяр Билгүүнд баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баяр",
+            "B": "Билгүүнд",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-RSO",
+        "block": "gate-2-0",
+        "order": "RSO",
+        "swap": 1,
+        "input": {
+          "sentence": "Билгүүнд Баяр баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Билгүүнд",
+            "B": "Баяр",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-OSR",
+        "block": "gate-2-0",
+        "order": "OSR",
+        "swap": 1,
+        "input": {
+          "sentence": "Баримтыг Баяр Билгүүнд үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баримтыг",
+            "B": "Баяр",
+            "C": "Билгүүнд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-SRO",
+        "block": "gate-3-0",
+        "order": "SRO",
+        "swap": 0,
+        "input": {
+          "sentence": "Тэмүүлэн Номинд карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Тэмүүлэн",
+            "B": "Номинд",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-RSO",
+        "block": "gate-3-0",
+        "order": "RSO",
+        "swap": 0,
+        "input": {
+          "sentence": "Номинд Тэмүүлэн карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Номинд",
+            "B": "Тэмүүлэн",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-OSR",
+        "block": "gate-3-0",
+        "order": "OSR",
+        "swap": 0,
+        "input": {
+          "sentence": "Картыг Тэмүүлэн Номинд илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Картыг",
+            "B": "Тэмүүлэн",
+            "C": "Номинд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-SRO",
+        "block": "gate-3-0",
+        "order": "SRO",
+        "swap": 1,
+        "input": {
+          "sentence": "Номин Тэмүүлэнд карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Номин",
+            "B": "Тэмүүлэнд",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-RSO",
+        "block": "gate-3-0",
+        "order": "RSO",
+        "swap": 1,
+        "input": {
+          "sentence": "Тэмүүлэнд Номин карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Тэмүүлэнд",
+            "B": "Номин",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-OSR",
+        "block": "gate-3-0",
+        "order": "OSR",
+        "swap": 1,
+        "input": {
+          "sentence": "Картыг Номин Тэмүүлэнд илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Картыг",
+            "B": "Номин",
+            "C": "Тэмүүлэнд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      }
+    ],
+    "contrastive": [
+      {
+        "id": "gate-2-0-0-SRO",
+        "block": "gate-2-0",
+        "order": "SRO",
+        "swap": 0,
+        "input": {
+          "sentence": "Билгүүн Баярт баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Билгүүн",
+            "B": "Баярт",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-0-RSO",
+        "block": "gate-2-0",
+        "order": "RSO",
+        "swap": 0,
+        "input": {
+          "sentence": "Баярт Билгүүн баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баярт",
+            "B": "Билгүүн",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-0-OSR",
+        "block": "gate-2-0",
+        "order": "OSR",
+        "swap": 0,
+        "input": {
+          "sentence": "Баримтыг Билгүүн Баярт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баримтыг",
+            "B": "Билгүүн",
+            "C": "Баярт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-SRO",
+        "block": "gate-2-0",
+        "order": "SRO",
+        "swap": 1,
+        "input": {
+          "sentence": "Баяр Билгүүнд баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баяр",
+            "B": "Билгүүнд",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-RSO",
+        "block": "gate-2-0",
+        "order": "RSO",
+        "swap": 1,
+        "input": {
+          "sentence": "Билгүүнд Баяр баримт үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Билгүүнд",
+            "B": "Баяр",
+            "C": "баримт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-2-0-1-OSR",
+        "block": "gate-2-0",
+        "order": "OSR",
+        "swap": 1,
+        "input": {
+          "sentence": "Баримтыг Баяр Билгүүнд үзүүлсэн.",
+          "candidate_spans": {
+            "A": "Баримтыг",
+            "B": "Баяр",
+            "C": "Билгүүнд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-SRO",
+        "block": "gate-3-0",
+        "order": "SRO",
+        "swap": 0,
+        "input": {
+          "sentence": "Тэмүүлэн Номинд карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Тэмүүлэн",
+            "B": "Номинд",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-RSO",
+        "block": "gate-3-0",
+        "order": "RSO",
+        "swap": 0,
+        "input": {
+          "sentence": "Номинд Тэмүүлэн карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Номинд",
+            "B": "Тэмүүлэн",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-0-OSR",
+        "block": "gate-3-0",
+        "order": "OSR",
+        "swap": 0,
+        "input": {
+          "sentence": "Картыг Тэмүүлэн Номинд илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Картыг",
+            "B": "Тэмүүлэн",
+            "C": "Номинд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-SRO",
+        "block": "gate-3-0",
+        "order": "SRO",
+        "swap": 1,
+        "input": {
+          "sentence": "Номин Тэмүүлэнд карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Номин",
+            "B": "Тэмүүлэнд",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-RSO",
+        "block": "gate-3-0",
+        "order": "RSO",
+        "swap": 1,
+        "input": {
+          "sentence": "Тэмүүлэнд Номин карт илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Тэмүүлэнд",
+            "B": "Номин",
+            "C": "карт"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "id": "gate-3-0-1-OSR",
+        "block": "gate-3-0",
+        "order": "OSR",
+        "swap": 1,
+        "input": {
+          "sentence": "Картыг Номин Тэмүүлэнд илгээгээгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Картыг",
+            "B": "Номин",
+            "C": "Тэмүүлэнд"
+          }
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      }
+    ]
+  },
+  "deployed": {
+    "old": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "generic": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "contrastive": "Revise the old semantic role procedure using corrected minimal contrasts. Each group contains the same two people and object in different word orders and with reversed roles. Compare the forms assigned each role, identify what changed and what stayed constant, and express an actionable rule grounded in observable surface features that works even when the order changes. Avoid repeating definitions or memorizing label IDs, names, or complete sentences. Write only an English procedure at most 100 words."
+  }
+}

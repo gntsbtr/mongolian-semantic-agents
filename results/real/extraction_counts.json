@@ -1,0 +1,46 @@
+{
+  "literary": {
+    "trees": 1836,
+    "labels": {
+      "SBJ": 1837,
+      "ADV": 1796,
+      "PRD": 3139,
+      "ADJ": 672,
+      "CMP": 663,
+      "OBJ": 1077
+    }
+  },
+  "newspaper": {
+    "trees": 1324,
+    "labels": {
+      "ADJ": 2357,
+      "ADV": 1218,
+      "SBJ": 1512,
+      "OBJ": 1805,
+      "PRD": 2446,
+      "CMP": 1381
+    }
+  },
+  "official": {
+    "trees": 213,
+    "labels": {
+      "ADJ": 571,
+      "ADV": 116,
+      "SBJ": 150,
+      "OBJ": 357,
+      "PRD": 326,
+      "CMP": 267
+    }
+  },
+  "scientific": {
+    "trees": 2726,
+    "labels": {
+      "ADJ": 1301,
+      "SBJ": 1319,
+      "ADV": 1090,
+      "OBJ": 2166,
+      "PRD": 3391,
+      "CMP": 1139
+    }
+  }
+}

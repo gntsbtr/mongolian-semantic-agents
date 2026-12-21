@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "literary:38:0:24",
+    "genre": "literary",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "OBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:88:0:13",
+    "genre": "literary",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "PRD",
+      "96": "CMP",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "literary:1340:0:1",
+    "genre": "literary",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "CMP",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "literary:157:2:4",
+    "genre": "literary",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "literary:385:7:9",
+    "genre": "literary",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "PRD",
+      "24": "ADJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:1213:3:5",
+    "genre": "literary",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "PRD",
+      "96": "CMP",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "literary:852:1:3",
+    "genre": "literary",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:411:2:5",
+    "genre": "literary",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "PRD",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "literary:201:2:3",
+    "genre": "literary",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:500:25:28",
+    "genre": "literary",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "literary:800:8:18",
+    "genre": "literary",
+    "gold": "CMP",
+    "predictions": {
+      "6": "ADV",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "literary:394:5:6",
+    "genre": "literary",
+    "gold": "CMP",
+    "predictions": {
+      "6": "OBJ",
+      "24": "PRD",
+      "96": "CMP",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "literary:660:0:1",
+    "genre": "literary",
+    "gold": "CMP",
+    "predictions": {
+      "6": "OBJ",
+      "24": "OBJ",
+      "96": "ADV",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "literary:425:6:8",
+    "genre": "literary",
+    "gold": "CMP",
+    "predictions": {
+      "6": "PRD",
+      "24": "ADJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:258:67:69",
+    "genre": "literary",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:787:25:35",
+    "genre": "literary",
+    "gold": "PRD",
+    "predictions": {
+      "6": "PRD",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "literary:1253:3:7",
+    "genre": "literary",
+    "gold": "PRD",
+    "predictions": {
+      "6": "CMP",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "literary:1820:7:8",
+    "genre": "literary",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "CMP",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "literary:670:0:22",
+    "genre": "literary",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "literary:777:2:4",
+    "genre": "literary",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "literary:1619:4:6",
+    "genre": "literary",
+    "gold": "ADV",
+    "predictions": {
+      "6": "OBJ",
+      "24": "OBJ",
+      "96": "PRD",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "literary:766:0:13",
+    "genre": "literary",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "OBJ",
+      "96": "CMP",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "literary:261:55:56",
+    "genre": "literary",
+    "gold": "ADV",
+    "predictions": {
+      "6": "ADJ",
+      "24": "ADJ",
+      "96": "ADV",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "literary:353:5:7",
+    "genre": "literary",
+    "gold": "ADV",
+    "predictions": {
+      "6": "PRD",
+      "24": "ADJ",
+      "96": "ADV",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "literary:499:1:3",
+    "genre": "literary",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "PRD",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "literary:323:8:10",
+    "genre": "literary",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "literary:122:2:4",
+    "genre": "literary",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "SBJ",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "literary:172:2:7",
+    "genre": "literary",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "literary:1062:1:2",
+    "genre": "literary",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "literary:167:2:7",
+    "genre": "literary",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:678:0:16",
+    "genre": "newspaper",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "newspaper:16:35:39",
+    "genre": "newspaper",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:476:2:9",
+    "genre": "newspaper",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "newspaper:772:2:4",
+    "genre": "newspaper",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:138:6:9",
+    "genre": "newspaper",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "ADJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:309:22:24",
+    "genre": "newspaper",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADV",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:327:0:9",
+    "genre": "newspaper",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:454:0:7",
+    "genre": "newspaper",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:403:5:8",
+    "genre": "newspaper",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "ADJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:478:22:24",
+    "genre": "newspaper",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADV",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:561:0:12",
+    "genre": "newspaper",
+    "gold": "CMP",
+    "predictions": {
+      "6": "ADV",
+      "24": "CMP",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "newspaper:336:6:19",
+    "genre": "newspaper",
+    "gold": "CMP",
+    "predictions": {
+      "6": "PRD",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "newspaper:321:20:27",
+    "genre": "newspaper",
+    "gold": "CMP",
+    "predictions": {
+      "6": "OBJ",
+      "24": "SBJ",
+      "96": "ADV",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "newspaper:343:24:26",
+    "genre": "newspaper",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADV",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:144:11:12",
+    "genre": "newspaper",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "newspaper:1225:15:18",
+    "genre": "newspaper",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:36:15:17",
+    "genre": "newspaper",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADV",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:1319:24:27",
+    "genre": "newspaper",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:279:15:26",
+    "genre": "newspaper",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "SBJ",
+      "96": "PRD",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "newspaper:93:20:25",
+    "genre": "newspaper",
+    "gold": "PRD",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:416:42:43",
+    "genre": "newspaper",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "OBJ",
+      "96": "ADJ",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "newspaper:1291:24:26",
+    "genre": "newspaper",
+    "gold": "ADV",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADV",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:1236:13:22",
+    "genre": "newspaper",
+    "gold": "ADV",
+    "predictions": {
+      "6": "OBJ",
+      "24": "CMP",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "newspaper:242:0:3",
+    "genre": "newspaper",
+    "gold": "ADV",
+    "predictions": {
+      "6": "CMP",
+      "24": "CMP",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:1189:12:18",
+    "genre": "newspaper",
+    "gold": "ADV",
+    "predictions": {
+      "6": "OBJ",
+      "24": "SBJ",
+      "96": "ADV",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "newspaper:402:17:33",
+    "genre": "newspaper",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "SBJ",
+      "96": "ADV",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "newspaper:53:14:15",
+    "genre": "newspaper",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "newspaper:292:8:16",
+    "genre": "newspaper",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "PRD",
+      "24": "ADJ",
+      "96": "SBJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:176:5:8",
+    "genre": "newspaper",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "ADJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "newspaper:1323:17:30",
+    "genre": "newspaper",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "PRD",
+      "24": "ADV",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "official:38:0:8",
+    "genre": "official",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADV",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "official:38:9:14",
+    "genre": "official",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "ADV",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "official:155:2:4",
+    "genre": "official",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "CMP",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "official:91:0:5",
+    "genre": "official",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:166:1:3",
+    "genre": "official",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "CMP",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "official:111:5:13",
+    "genre": "official",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "official:18:0:1",
+    "genre": "official",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "ADV",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "official:59:0:12",
+    "genre": "official",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "official:134:11:25",
+    "genre": "official",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "official:179:15:17",
+    "genre": "official",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "ADJ",
+      "24": "SBJ",
+      "96": "ADJ",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "official:205:11:13",
+    "genre": "official",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "official:36:14:18",
+    "genre": "official",
+    "gold": "CMP",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "official:159:27:28",
+    "genre": "official",
+    "gold": "CMP",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "official:155:4:5",
+    "genre": "official",
+    "gold": "CMP",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "CMP",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "official:131:16:19",
+    "genre": "official",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "official:166:1:25",
+    "genre": "official",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:23:20:23",
+    "genre": "official",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:24:7:10",
+    "genre": "official",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:184:2:20",
+    "genre": "official",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:187:2:11",
+    "genre": "official",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:117:1:4",
+    "genre": "official",
+    "gold": "ADV",
+    "predictions": {
+      "6": "OBJ",
+      "24": "OBJ",
+      "96": "CMP",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "official:9:0:3",
+    "genre": "official",
+    "gold": "ADV",
+    "predictions": {
+      "6": "OBJ",
+      "24": "PRD",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:192:3:10",
+    "genre": "official",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "official:163:1:13",
+    "genre": "official",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "official:186:2:3",
+    "genre": "official",
+    "gold": "ADV",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "CMP",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "official:183:8:9",
+    "genre": "official",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "official:211:50:55",
+    "genre": "official",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "CMP",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "official:17:0:2",
+    "genre": "official",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "OBJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "official:118:0:3",
+    "genre": "official",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "official:54:2:4",
+    "genre": "official",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "OBJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "scientific:748:0:1",
+    "genre": "scientific",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "OBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:2599:10:13",
+    "genre": "scientific",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "CMP",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:2069:16:18",
+    "genre": "scientific",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADV",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:717:0:6",
+    "genre": "scientific",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:2488:0:2",
+    "genre": "scientific",
+    "gold": "SBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "scientific:992:6:7",
+    "genre": "scientific",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "scientific:1955:1:2",
+    "genre": "scientific",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:46:12:14",
+    "genre": "scientific",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "CMP",
+      "24": "OBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:239:1:5",
+    "genre": "scientific",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "scientific:1676:0:1",
+    "genre": "scientific",
+    "gold": "OBJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "OBJ",
+      "96": "OBJ",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "scientific:2259:4:8",
+    "genre": "scientific",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "scientific:1905:5:9",
+    "genre": "scientific",
+    "gold": "CMP",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:202:2:5",
+    "genre": "scientific",
+    "gold": "CMP",
+    "predictions": {
+      "6": "SBJ",
+      "24": "CMP",
+      "96": "ADJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:1454:10:14",
+    "genre": "scientific",
+    "gold": "CMP",
+    "predictions": {
+      "6": "CMP",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:2217:13:16",
+    "genre": "scientific",
+    "gold": "CMP",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADV",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:442:1:5",
+    "genre": "scientific",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "scientific:2487:10:12",
+    "genre": "scientific",
+    "gold": "PRD",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADJ",
+      "96": "ADV",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "scientific:2699:3:6",
+    "genre": "scientific",
+    "gold": "PRD",
+    "predictions": {
+      "6": "ADV",
+      "24": "OBJ",
+      "96": "CMP",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "scientific:42:0:7",
+    "genre": "scientific",
+    "gold": "PRD",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:2719:1:3",
+    "genre": "scientific",
+    "gold": "PRD",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "OBJ"
+    }
+  },
+  {
+    "id": "scientific:2074:1:3",
+    "genre": "scientific",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:2706:1:5",
+    "genre": "scientific",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "CMP",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:1194:1:12",
+    "genre": "scientific",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "PRD",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "scientific:32:1:5",
+    "genre": "scientific",
+    "gold": "ADV",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "CMP"
+    }
+  },
+  {
+    "id": "scientific:1992:4:6",
+    "genre": "scientific",
+    "gold": "ADV",
+    "predictions": {
+      "6": "ADV",
+      "24": "ADV",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  },
+  {
+    "id": "scientific:840:2:7",
+    "genre": "scientific",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "scientific:10:15:17",
+    "genre": "scientific",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "OBJ",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "PRD"
+    }
+  },
+  {
+    "id": "scientific:1056:1:3",
+    "genre": "scientific",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "ADJ",
+      "24": "ADJ",
+      "96": "ADJ",
+      "384": "ADJ"
+    }
+  },
+  {
+    "id": "scientific:1481:1:3",
+    "genre": "scientific",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "ADV",
+      "96": "ADV",
+      "384": "ADV"
+    }
+  },
+  {
+    "id": "scientific:632:1:25",
+    "genre": "scientific",
+    "gold": "ADJ",
+    "predictions": {
+      "6": "SBJ",
+      "24": "SBJ",
+      "96": "SBJ",
+      "384": "SBJ"
+    }
+  }
+]

@@ -1,0 +1,740 @@
+{
+  "roles": {
+    "feedback": [
+      {
+        "input": {
+          "sentence": "Түлхүүрийг Мөнх Ануд өгсөн.",
+          "candidate_spans": {
+            "A": "Түлхүүрийг",
+            "B": "Мөнх",
+            "C": "Ануд"
+          }
+        },
+        "attempt": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Түлхүүрийг Билгүүн Баярт явуулаагүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Түлхүүрийг",
+            "B": "Билгүүн",
+            "C": "Баярт"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Баярт Билгүүн түлхүүр өгөөгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Баярт",
+            "B": "Билгүүн",
+            "C": "түлхүүр"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Баяр Билгүүнд баримт явуулсан байж магадгүй.",
+          "candidate_spans": {
+            "A": "Баяр",
+            "B": "Билгүүнд",
+            "C": "баримт"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      }
+    ],
+    "candidate": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "prior_gate": {
+      "correct": 1,
+      "n": 4,
+      "records": [
+        {
+          "id": "gate-3-0",
+          "prediction": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "C",
+            "theme": "A"
+          }
+        },
+        {
+          "id": "gate-3-1",
+          "prediction": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "C",
+            "theme": "A"
+          }
+        },
+        {
+          "id": "gate-3-2",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "gate-3-3",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          }
+        }
+      ]
+    },
+    "candidate_gate": {
+      "correct": 1,
+      "n": 4,
+      "records": [
+        {
+          "id": "gate-3-0",
+          "prediction": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "C",
+            "theme": "A"
+          }
+        },
+        {
+          "id": "gate-3-1",
+          "prediction": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "C",
+            "theme": "A"
+          }
+        },
+        {
+          "id": "gate-3-2",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "gate-3-3",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          }
+        }
+      ]
+    },
+    "prior_retention": {
+      "correct": 1,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-roles-1-0",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-1",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-2",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        }
+      ]
+    },
+    "candidate_retention": {
+      "correct": 1,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-roles-1-0",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-1",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-2",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        }
+      ]
+    },
+    "accepted": false,
+    "note": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "challenge_error": true
+  },
+  "polarity": {
+    "feedback": [
+      {
+        "input": {
+          "sentence": "Түлхүүрийг Мөнх Ануд өгсөн.",
+          "candidate_spans": {
+            "A": "Түлхүүрийг",
+            "B": "Мөнх",
+            "C": "Ануд"
+          }
+        },
+        "attempt": {
+          "polarity": "positive"
+        },
+        "correction": {
+          "polarity": "positive"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Түлхүүрийг Билгүүн Баярт явуулаагүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Түлхүүрийг",
+            "B": "Билгүүн",
+            "C": "Баярт"
+          }
+        },
+        "attempt": {
+          "polarity": "negative"
+        },
+        "correction": {
+          "polarity": "negative"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Баярт Билгүүн түлхүүр өгөөгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Баярт",
+            "B": "Билгүүн",
+            "C": "түлхүүр"
+          }
+        },
+        "attempt": {
+          "polarity": "negative"
+        },
+        "correction": {
+          "polarity": "negative"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Баяр Билгүүнд баримт явуулсан байж магадгүй.",
+          "candidate_spans": {
+            "A": "Баяр",
+            "B": "Билгүүнд",
+            "C": "баримт"
+          }
+        },
+        "attempt": {
+          "polarity": "positive"
+        },
+        "correction": {
+          "polarity": "positive"
+        }
+      }
+    ],
+    "candidate": "",
+    "prior_gate": {
+      "correct": 4,
+      "n": 4,
+      "records": [
+        {
+          "id": "gate-3-0",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "gate-3-1",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "gate-3-2",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "gate-3-3",
+          "prediction": {
+            "polarity": "positive"
+          },
+          "gold": {
+            "polarity": "positive"
+          }
+        }
+      ]
+    },
+    "candidate_gate": {
+      "correct": 4,
+      "n": 4,
+      "records": [
+        {
+          "id": "gate-3-0",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "gate-3-1",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "gate-3-2",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "gate-3-3",
+          "prediction": {
+            "polarity": "positive"
+          },
+          "gold": {
+            "polarity": "positive"
+          }
+        }
+      ]
+    },
+    "prior_retention": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-polarity-1-10",
+          "prediction": {
+            "polarity": "positive"
+          },
+          "gold": {
+            "polarity": "positive"
+          }
+        },
+        {
+          "id": "retain-polarity-1-11",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "retain-polarity-1-12",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        }
+      ]
+    },
+    "candidate_retention": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-polarity-1-10",
+          "prediction": {
+            "polarity": "positive"
+          },
+          "gold": {
+            "polarity": "positive"
+          }
+        },
+        {
+          "id": "retain-polarity-1-11",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "retain-polarity-1-12",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        }
+      ]
+    },
+    "accepted": false,
+    "note": "For each sentence, identify the verb phrase that indicates the event's polarity. The verb phrase must be the last action in the sentence (e.g., 'өгсөн' for positive, 'өгөөгүй' for negative). The polarity is positive if the verb phrase is affirmative (e.g., 'өгсөн'), negative if it's negative (e.g., 'өгөөгүй').",
+    "challenge_error": false
+  },
+  "modality": {
+    "feedback": [
+      {
+        "input": {
+          "sentence": "Түлхүүрийг Мөнх Ануд өгсөн.",
+          "candidate_spans": {
+            "A": "Түлхүүрийг",
+            "B": "Мөнх",
+            "C": "Ануд"
+          }
+        },
+        "attempt": {
+          "modality": "asserted"
+        },
+        "correction": {
+          "modality": "asserted"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Түлхүүрийг Билгүүн Баярт явуулаагүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Түлхүүрийг",
+            "B": "Билгүүн",
+            "C": "Баярт"
+          }
+        },
+        "attempt": {
+          "modality": "possible"
+        },
+        "correction": {
+          "modality": "possible"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Баярт Билгүүн түлхүүр өгөөгүй байж магадгүй.",
+          "candidate_spans": {
+            "A": "Баярт",
+            "B": "Билгүүн",
+            "C": "түлхүүр"
+          }
+        },
+        "attempt": {
+          "modality": "possible"
+        },
+        "correction": {
+          "modality": "possible"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Баяр Билгүүнд баримт явуулсан байж магадгүй.",
+          "candidate_spans": {
+            "A": "Баяр",
+            "B": "Билгүүнд",
+            "C": "баримт"
+          }
+        },
+        "attempt": {
+          "modality": "possible"
+        },
+        "correction": {
+          "modality": "possible"
+        }
+      }
+    ],
+    "candidate": "",
+    "prior_gate": {
+      "correct": 4,
+      "n": 4,
+      "records": [
+        {
+          "id": "gate-3-0",
+          "prediction": {
+            "modality": "asserted"
+          },
+          "gold": {
+            "modality": "asserted"
+          }
+        },
+        {
+          "id": "gate-3-1",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "gate-3-2",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "gate-3-3",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        }
+      ]
+    },
+    "candidate_gate": {
+      "correct": 4,
+      "n": 4,
+      "records": [
+        {
+          "id": "gate-3-0",
+          "prediction": {
+            "modality": "asserted"
+          },
+          "gold": {
+            "modality": "asserted"
+          }
+        },
+        {
+          "id": "gate-3-1",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "gate-3-2",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "gate-3-3",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        }
+      ]
+    },
+    "prior_retention": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-modality-1-20",
+          "prediction": {
+            "modality": "asserted"
+          },
+          "gold": {
+            "modality": "asserted"
+          }
+        },
+        {
+          "id": "retain-modality-1-21",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "retain-modality-1-22",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        }
+      ]
+    },
+    "candidate_retention": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-modality-1-20",
+          "prediction": {
+            "modality": "asserted"
+          },
+          "gold": {
+            "modality": "asserted"
+          }
+        },
+        {
+          "id": "retain-modality-1-21",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "retain-modality-1-22",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        }
+      ]
+    },
+    "accepted": false,
+    "note": "In Mongolian, the modality (asserted vs. possible) is determined by the presence of the verb 'өгсөн' (past tense) or 'явуулсан' (past tense) with the particle 'байж магадгүй' (possible). For 'asserted', the sentence ends with a past tense verb without 'байж магадгүй'. For 'possible', the sentence includes 'байж магадгүй' after the past tense verb.",
+    "challenge_error": false
+  }
+}

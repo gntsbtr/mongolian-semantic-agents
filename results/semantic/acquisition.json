@@ -1,0 +1,453 @@
+{
+  "roles": {
+    "feedback": [
+      {
+        "input": {
+          "sentence": "Болд Сараад ном өгсөн.",
+          "candidate_spans": {
+            "A": "Болд",
+            "B": "Сараад",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Болдод Бат ном явуулсан.",
+          "candidate_spans": {
+            "A": "Болдод",
+            "B": "Бат",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Бат Сараад ном өгсөн.",
+          "candidate_spans": {
+            "A": "Бат",
+            "B": "Сараад",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Болдод Дорж захидал явуулсан.",
+          "candidate_spans": {
+            "A": "Болдод",
+            "B": "Дорж",
+            "C": "захидал"
+          }
+        },
+        "attempt": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        },
+        "correction": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C"
+        }
+      }
+    ],
+    "candidate": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred.",
+    "baseline": {
+      "correct": 1,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-roles-1-0",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-1",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-2",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        }
+      ]
+    },
+    "candidate_retention": {
+      "correct": 1,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-roles-1-0",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-1",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        },
+        {
+          "id": "retain-roles-1-2",
+          "prediction": {
+            "agent": "A",
+            "recipient": "B",
+            "theme": "C"
+          },
+          "gold": {
+            "agent": "B",
+            "recipient": "A",
+            "theme": "C"
+          }
+        }
+      ]
+    },
+    "accepted": true,
+    "note": "In Mongolian, the agent is the subject performing the action (e.g., 'Болд' = 'Bolod'), recipient is the object receiver (e.g., 'Сараад' = 'Saraad'), and theme is the transferred object (e.g., 'ном' = 'book'). The correction shows that the agent and recipient roles are consistent with the sentence structure where the agent acts on the recipient to transfer the theme. The key is that the agent is the one who performs the action (e.g., gives), recipient is the one who receives, and theme is the object being transferred."
+  },
+  "polarity": {
+    "feedback": [
+      {
+        "input": {
+          "sentence": "Сараа Батад захидал өгсөн.",
+          "candidate_spans": {
+            "A": "Сараа",
+            "B": "Батад",
+            "C": "захидал"
+          }
+        },
+        "attempt": {
+          "polarity": "positive"
+        },
+        "correction": {
+          "polarity": "positive"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Дорж Болдод ном өгөөгүй.",
+          "candidate_spans": {
+            "A": "Дорж",
+            "B": "Болдод",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "polarity": "negative"
+        },
+        "correction": {
+          "polarity": "negative"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Болд Доржид зураг явуулсан.",
+          "candidate_spans": {
+            "A": "Болд",
+            "B": "Доржид",
+            "C": "зураг"
+          }
+        },
+        "attempt": {
+          "polarity": "positive"
+        },
+        "correction": {
+          "polarity": "positive"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Бат Болдод ном явуулаагүй.",
+          "candidate_spans": {
+            "A": "Бат",
+            "B": "Болдод",
+            "C": "ном"
+          }
+        },
+        "attempt": {
+          "polarity": "negative"
+        },
+        "correction": {
+          "polarity": "negative"
+        }
+      }
+    ],
+    "candidate": "For each sentence, identify the verb phrase that indicates the event's polarity. The verb phrase must be the last action in the sentence (e.g., 'өгсөн' for positive, 'өгөөгүй' for negative). The polarity is positive if the verb phrase is affirmative (e.g., 'өгсөн'), negative if it's negative (e.g., 'өгөөгүй').",
+    "baseline": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-polarity-1-10",
+          "prediction": {
+            "polarity": "positive"
+          },
+          "gold": {
+            "polarity": "positive"
+          }
+        },
+        {
+          "id": "retain-polarity-1-11",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "retain-polarity-1-12",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        }
+      ]
+    },
+    "candidate_retention": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-polarity-1-10",
+          "prediction": {
+            "polarity": "positive"
+          },
+          "gold": {
+            "polarity": "positive"
+          }
+        },
+        {
+          "id": "retain-polarity-1-11",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        },
+        {
+          "id": "retain-polarity-1-12",
+          "prediction": {
+            "polarity": "negative"
+          },
+          "gold": {
+            "polarity": "negative"
+          }
+        }
+      ]
+    },
+    "accepted": true,
+    "note": "For each sentence, identify the verb phrase that indicates the event's polarity. The verb phrase must be the last action in the sentence (e.g., 'өгсөн' for positive, 'өгөөгүй' for negative). The polarity is positive if the verb phrase is affirmative (e.g., 'өгсөн'), negative if it's negative (e.g., 'өгөөгүй')."
+  },
+  "modality": {
+    "feedback": [
+      {
+        "input": {
+          "sentence": "Дорж Батад зураг өгсөн.",
+          "candidate_spans": {
+            "A": "Дорж",
+            "B": "Батад",
+            "C": "зураг"
+          }
+        },
+        "attempt": {
+          "modality": "asserted"
+        },
+        "correction": {
+          "modality": "asserted"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Сараа Болдод зураг өгсөн байж магадгүй.",
+          "candidate_spans": {
+            "A": "Сараа",
+            "B": "Болдод",
+            "C": "зураг"
+          }
+        },
+        "attempt": {
+          "modality": "possible"
+        },
+        "correction": {
+          "modality": "possible"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Дорж Батад захидал явуулсан.",
+          "candidate_spans": {
+            "A": "Дорж",
+            "B": "Батад",
+            "C": "захидал"
+          }
+        },
+        "attempt": {
+          "modality": "asserted"
+        },
+        "correction": {
+          "modality": "asserted"
+        }
+      },
+      {
+        "input": {
+          "sentence": "Дорж Болдод зураг явуулсан байж магадгүй.",
+          "candidate_spans": {
+            "A": "Дорж",
+            "B": "Болдод",
+            "C": "зураг"
+          }
+        },
+        "attempt": {
+          "modality": "possible"
+        },
+        "correction": {
+          "modality": "possible"
+        }
+      }
+    ],
+    "candidate": "In Mongolian, the modality (asserted vs. possible) is determined by the presence of the verb 'өгсөн' (past tense) or 'явуулсан' (past tense) with the particle 'байж магадгүй' (possible). For 'asserted', the sentence ends with a past tense verb without 'байж магадгүй'. For 'possible', the sentence includes 'байж магадгүй' after the past tense verb.",
+    "baseline": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-modality-1-20",
+          "prediction": {
+            "modality": "asserted"
+          },
+          "gold": {
+            "modality": "asserted"
+          }
+        },
+        {
+          "id": "retain-modality-1-21",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "retain-modality-1-22",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        }
+      ]
+    },
+    "candidate_retention": {
+      "correct": 3,
+      "n": 3,
+      "records": [
+        {
+          "id": "retain-modality-1-20",
+          "prediction": {
+            "modality": "asserted"
+          },
+          "gold": {
+            "modality": "asserted"
+          }
+        },
+        {
+          "id": "retain-modality-1-21",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        },
+        {
+          "id": "retain-modality-1-22",
+          "prediction": {
+            "modality": "possible"
+          },
+          "gold": {
+            "modality": "possible"
+          }
+        }
+      ]
+    },
+    "accepted": true,
+    "note": "In Mongolian, the modality (asserted vs. possible) is determined by the presence of the verb 'өгсөн' (past tense) or 'явуулсан' (past tense) with the particle 'байж магадгүй' (possible). For 'asserted', the sentence ends with a past tense verb without 'байж магадгүй'. For 'possible', the sentence includes 'байж магадгүй' after the past tense verb."
+  }
+}

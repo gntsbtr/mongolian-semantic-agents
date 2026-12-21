@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "0-0-0-SRO-1",
+    "group": 0,
+    "block": "0-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Наран Энхжинд хайрцгийг өгсөн.",
+      "candidate_spans": {
+        "A": "Наран",
+        "B": "Энхжинд",
+        "C": "хайрцгийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-0-SRO-0",
+    "group": 0,
+    "block": "0-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Наран Энхжинд хайрцаг өгсөн.",
+      "candidate_spans": {
+        "A": "Наран",
+        "B": "Энхжинд",
+        "C": "хайрцаг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-0-RSO-1",
+    "group": 0,
+    "block": "0-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Энхжинд Наран хайрцгийг өгсөн.",
+      "candidate_spans": {
+        "A": "Энхжинд",
+        "B": "Наран",
+        "C": "хайрцгийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-0-RSO-0",
+    "group": 0,
+    "block": "0-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Энхжинд Наран хайрцаг өгсөн.",
+      "candidate_spans": {
+        "A": "Энхжинд",
+        "B": "Наран",
+        "C": "хайрцаг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-0-OSR-1",
+    "group": 0,
+    "block": "0-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Хайрцгийг Наран Энхжинд өгсөн.",
+      "candidate_spans": {
+        "A": "Хайрцгийг",
+        "B": "Наран",
+        "C": "Энхжинд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "0-0-1-SRO-1",
+    "group": 0,
+    "block": "0-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Энхжин Наранд хайрцгийг өгсөн.",
+      "candidate_spans": {
+        "A": "Энхжин",
+        "B": "Наранд",
+        "C": "хайрцгийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-1-SRO-0",
+    "group": 0,
+    "block": "0-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Энхжин Наранд хайрцаг өгсөн.",
+      "candidate_spans": {
+        "A": "Энхжин",
+        "B": "Наранд",
+        "C": "хайрцаг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-1-RSO-1",
+    "group": 0,
+    "block": "0-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Наранд Энхжин хайрцгийг өгсөн.",
+      "candidate_spans": {
+        "A": "Наранд",
+        "B": "Энхжин",
+        "C": "хайрцгийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-1-RSO-0",
+    "group": 0,
+    "block": "0-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Наранд Энхжин хайрцаг өгсөн.",
+      "candidate_spans": {
+        "A": "Наранд",
+        "B": "Энхжин",
+        "C": "хайрцаг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-0-1-OSR-1",
+    "group": 0,
+    "block": "0-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Хайрцгийг Энхжин Наранд өгсөн.",
+      "candidate_spans": {
+        "A": "Хайрцгийг",
+        "B": "Энхжин",
+        "C": "Наранд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "0-1-0-SRO-1",
+    "group": 0,
+    "block": "0-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Мягмар Анандад тоглоомыг явуулсан.",
+      "candidate_spans": {
+        "A": "Мягмар",
+        "B": "Анандад",
+        "C": "тоглоомыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-0-SRO-0",
+    "group": 0,
+    "block": "0-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Мягмар Анандад тоглоом явуулсан.",
+      "candidate_spans": {
+        "A": "Мягмар",
+        "B": "Анандад",
+        "C": "тоглоом"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-0-RSO-1",
+    "group": 0,
+    "block": "0-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Анандад Мягмар тоглоомыг явуулсан.",
+      "candidate_spans": {
+        "A": "Анандад",
+        "B": "Мягмар",
+        "C": "тоглоомыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-0-RSO-0",
+    "group": 0,
+    "block": "0-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Анандад Мягмар тоглоом явуулсан.",
+      "candidate_spans": {
+        "A": "Анандад",
+        "B": "Мягмар",
+        "C": "тоглоом"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-0-OSR-1",
+    "group": 0,
+    "block": "0-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Тоглоомыг Мягмар Анандад явуулсан.",
+      "candidate_spans": {
+        "A": "Тоглоомыг",
+        "B": "Мягмар",
+        "C": "Анандад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "0-1-1-SRO-1",
+    "group": 0,
+    "block": "0-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Ананд Мягмарт тоглоомыг явуулсан.",
+      "candidate_spans": {
+        "A": "Ананд",
+        "B": "Мягмарт",
+        "C": "тоглоомыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-1-SRO-0",
+    "group": 0,
+    "block": "0-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Ананд Мягмарт тоглоом явуулсан.",
+      "candidate_spans": {
+        "A": "Ананд",
+        "B": "Мягмарт",
+        "C": "тоглоом"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-1-RSO-1",
+    "group": 0,
+    "block": "0-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Мягмарт Ананд тоглоомыг явуулсан.",
+      "candidate_spans": {
+        "A": "Мягмарт",
+        "B": "Ананд",
+        "C": "тоглоомыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-1-RSO-0",
+    "group": 0,
+    "block": "0-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Мягмарт Ананд тоглоом явуулсан.",
+      "candidate_spans": {
+        "A": "Мягмарт",
+        "B": "Ананд",
+        "C": "тоглоом"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "0-1-1-OSR-1",
+    "group": 0,
+    "block": "0-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Тоглоомыг Ананд Мягмарт явуулсан.",
+      "candidate_spans": {
+        "A": "Тоглоомыг",
+        "B": "Ананд",
+        "C": "Мягмарт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "1-0-0-SRO-1",
+    "group": 1,
+    "block": "1-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Ганболд Мөнхзаяад багцыг явуулсан.",
+      "candidate_spans": {
+        "A": "Ганболд",
+        "B": "Мөнхзаяад",
+        "C": "багцыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-0-SRO-0",
+    "group": 1,
+    "block": "1-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Ганболд Мөнхзаяад багц явуулсан.",
+      "candidate_spans": {
+        "A": "Ганболд",
+        "B": "Мөнхзаяад",
+        "C": "багц"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-0-RSO-1",
+    "group": 1,
+    "block": "1-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Мөнхзаяад Ганболд багцыг явуулсан.",
+      "candidate_spans": {
+        "A": "Мөнхзаяад",
+        "B": "Ганболд",
+        "C": "багцыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-0-RSO-0",
+    "group": 1,
+    "block": "1-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Мөнхзаяад Ганболд багц явуулсан.",
+      "candidate_spans": {
+        "A": "Мөнхзаяад",
+        "B": "Ганболд",
+        "C": "багц"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-0-OSR-1",
+    "group": 1,
+    "block": "1-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Багцыг Ганболд Мөнхзаяад явуулсан.",
+      "candidate_spans": {
+        "A": "Багцыг",
+        "B": "Ганболд",
+        "C": "Мөнхзаяад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "1-0-1-SRO-1",
+    "group": 1,
+    "block": "1-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Мөнхзаяа Ганболдод багцыг явуулсан.",
+      "candidate_spans": {
+        "A": "Мөнхзаяа",
+        "B": "Ганболдод",
+        "C": "багцыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-1-SRO-0",
+    "group": 1,
+    "block": "1-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Мөнхзаяа Ганболдод багц явуулсан.",
+      "candidate_spans": {
+        "A": "Мөнхзаяа",
+        "B": "Ганболдод",
+        "C": "багц"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-1-RSO-1",
+    "group": 1,
+    "block": "1-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Ганболдод Мөнхзаяа багцыг явуулсан.",
+      "candidate_spans": {
+        "A": "Ганболдод",
+        "B": "Мөнхзаяа",
+        "C": "багцыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-1-RSO-0",
+    "group": 1,
+    "block": "1-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Ганболдод Мөнхзаяа багц явуулсан.",
+      "candidate_spans": {
+        "A": "Ганболдод",
+        "B": "Мөнхзаяа",
+        "C": "багц"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-0-1-OSR-1",
+    "group": 1,
+    "block": "1-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Багцыг Мөнхзаяа Ганболдод явуулсан.",
+      "candidate_spans": {
+        "A": "Багцыг",
+        "B": "Мөнхзаяа",
+        "C": "Ганболдод"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "1-1-0-SRO-1",
+    "group": 1,
+    "block": "1-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Дөлгөөн Тамирт судалгааг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Дөлгөөн",
+        "B": "Тамирт",
+        "C": "судалгааг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-0-SRO-0",
+    "group": 1,
+    "block": "1-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Дөлгөөн Тамирт судалгаа үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Дөлгөөн",
+        "B": "Тамирт",
+        "C": "судалгаа"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-0-RSO-1",
+    "group": 1,
+    "block": "1-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Тамирт Дөлгөөн судалгааг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Тамирт",
+        "B": "Дөлгөөн",
+        "C": "судалгааг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-0-RSO-0",
+    "group": 1,
+    "block": "1-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Тамирт Дөлгөөн судалгаа үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Тамирт",
+        "B": "Дөлгөөн",
+        "C": "судалгаа"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-0-OSR-1",
+    "group": 1,
+    "block": "1-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Судалгааг Дөлгөөн Тамирт үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Судалгааг",
+        "B": "Дөлгөөн",
+        "C": "Тамирт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "1-1-1-SRO-1",
+    "group": 1,
+    "block": "1-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Тамир Дөлгөөнд судалгааг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Тамир",
+        "B": "Дөлгөөнд",
+        "C": "судалгааг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-1-SRO-0",
+    "group": 1,
+    "block": "1-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Тамир Дөлгөөнд судалгаа үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Тамир",
+        "B": "Дөлгөөнд",
+        "C": "судалгаа"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-1-RSO-1",
+    "group": 1,
+    "block": "1-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Дөлгөөнд Тамир судалгааг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Дөлгөөнд",
+        "B": "Тамир",
+        "C": "судалгааг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-1-RSO-0",
+    "group": 1,
+    "block": "1-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Дөлгөөнд Тамир судалгаа үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Дөлгөөнд",
+        "B": "Тамир",
+        "C": "судалгаа"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "1-1-1-OSR-1",
+    "group": 1,
+    "block": "1-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Судалгааг Тамир Дөлгөөнд үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Судалгааг",
+        "B": "Тамир",
+        "C": "Дөлгөөнд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "2-0-0-SRO-1",
+    "group": 2,
+    "block": "2-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Идэр Нямд төлөвлөгөөг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Идэр",
+        "B": "Нямд",
+        "C": "төлөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-0-SRO-0",
+    "group": 2,
+    "block": "2-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Идэр Нямд төлөвлөгөө үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Идэр",
+        "B": "Нямд",
+        "C": "төлөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-0-RSO-1",
+    "group": 2,
+    "block": "2-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Нямд Идэр төлөвлөгөөг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Нямд",
+        "B": "Идэр",
+        "C": "төлөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-0-RSO-0",
+    "group": 2,
+    "block": "2-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Нямд Идэр төлөвлөгөө үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Нямд",
+        "B": "Идэр",
+        "C": "төлөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-0-OSR-1",
+    "group": 2,
+    "block": "2-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Төлөвлөгөөг Идэр Нямд үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Төлөвлөгөөг",
+        "B": "Идэр",
+        "C": "Нямд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "2-0-1-SRO-1",
+    "group": 2,
+    "block": "2-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Ням Идэрт төлөвлөгөөг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Ням",
+        "B": "Идэрт",
+        "C": "төлөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-1-SRO-0",
+    "group": 2,
+    "block": "2-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Ням Идэрт төлөвлөгөө үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Ням",
+        "B": "Идэрт",
+        "C": "төлөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-1-RSO-1",
+    "group": 2,
+    "block": "2-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Идэрт Ням төлөвлөгөөг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Идэрт",
+        "B": "Ням",
+        "C": "төлөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-1-RSO-0",
+    "group": 2,
+    "block": "2-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Идэрт Ням төлөвлөгөө үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Идэрт",
+        "B": "Ням",
+        "C": "төлөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-0-1-OSR-1",
+    "group": 2,
+    "block": "2-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Төлөвлөгөөг Ням Идэрт үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Төлөвлөгөөг",
+        "B": "Ням",
+        "C": "Идэрт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "2-1-0-SRO-1",
+    "group": 2,
+    "block": "2-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Ариунаа Хишигт урилгыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Ариунаа",
+        "B": "Хишигт",
+        "C": "урилгыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-0-SRO-0",
+    "group": 2,
+    "block": "2-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Ариунаа Хишигт урилга илгээсэн.",
+      "candidate_spans": {
+        "A": "Ариунаа",
+        "B": "Хишигт",
+        "C": "урилга"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-0-RSO-1",
+    "group": 2,
+    "block": "2-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Хишигт Ариунаа урилгыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Хишигт",
+        "B": "Ариунаа",
+        "C": "урилгыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-0-RSO-0",
+    "group": 2,
+    "block": "2-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Хишигт Ариунаа урилга илгээсэн.",
+      "candidate_spans": {
+        "A": "Хишигт",
+        "B": "Ариунаа",
+        "C": "урилга"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-0-OSR-1",
+    "group": 2,
+    "block": "2-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Урилгыг Ариунаа Хишигт илгээсэн.",
+      "candidate_spans": {
+        "A": "Урилгыг",
+        "B": "Ариунаа",
+        "C": "Хишигт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "2-1-1-SRO-1",
+    "group": 2,
+    "block": "2-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Хишиг Ариунаад урилгыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Хишиг",
+        "B": "Ариунаад",
+        "C": "урилгыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-1-SRO-0",
+    "group": 2,
+    "block": "2-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Хишиг Ариунаад урилга илгээсэн.",
+      "candidate_spans": {
+        "A": "Хишиг",
+        "B": "Ариунаад",
+        "C": "урилга"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-1-RSO-1",
+    "group": 2,
+    "block": "2-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Ариунаад Хишиг урилгыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Ариунаад",
+        "B": "Хишиг",
+        "C": "урилгыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-1-RSO-0",
+    "group": 2,
+    "block": "2-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Ариунаад Хишиг урилга илгээсэн.",
+      "candidate_spans": {
+        "A": "Ариунаад",
+        "B": "Хишиг",
+        "C": "урилга"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "2-1-1-OSR-1",
+    "group": 2,
+    "block": "2-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Урилгыг Хишиг Ариунаад илгээсэн.",
+      "candidate_spans": {
+        "A": "Урилгыг",
+        "B": "Хишиг",
+        "C": "Ариунаад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "3-0-0-SRO-1",
+    "group": 3,
+    "block": "3-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Гантулга Сэлэнгэд маягтыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Гантулга",
+        "B": "Сэлэнгэд",
+        "C": "маягтыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-0-SRO-0",
+    "group": 3,
+    "block": "3-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Гантулга Сэлэнгэд маягт илгээсэн.",
+      "candidate_spans": {
+        "A": "Гантулга",
+        "B": "Сэлэнгэд",
+        "C": "маягт"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-0-RSO-1",
+    "group": 3,
+    "block": "3-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Сэлэнгэд Гантулга маягтыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Сэлэнгэд",
+        "B": "Гантулга",
+        "C": "маягтыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-0-RSO-0",
+    "group": 3,
+    "block": "3-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Сэлэнгэд Гантулга маягт илгээсэн.",
+      "candidate_spans": {
+        "A": "Сэлэнгэд",
+        "B": "Гантулга",
+        "C": "маягт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-0-OSR-1",
+    "group": 3,
+    "block": "3-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Маягтыг Гантулга Сэлэнгэд илгээсэн.",
+      "candidate_spans": {
+        "A": "Маягтыг",
+        "B": "Гантулга",
+        "C": "Сэлэнгэд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "3-0-1-SRO-1",
+    "group": 3,
+    "block": "3-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Сэлэнгэ Гантулгад маягтыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Сэлэнгэ",
+        "B": "Гантулгад",
+        "C": "маягтыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-1-SRO-0",
+    "group": 3,
+    "block": "3-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Сэлэнгэ Гантулгад маягт илгээсэн.",
+      "candidate_spans": {
+        "A": "Сэлэнгэ",
+        "B": "Гантулгад",
+        "C": "маягт"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-1-RSO-1",
+    "group": 3,
+    "block": "3-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Гантулгад Сэлэнгэ маягтыг илгээсэн.",
+      "candidate_spans": {
+        "A": "Гантулгад",
+        "B": "Сэлэнгэ",
+        "C": "маягтыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-1-RSO-0",
+    "group": 3,
+    "block": "3-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Гантулгад Сэлэнгэ маягт илгээсэн.",
+      "candidate_spans": {
+        "A": "Гантулгад",
+        "B": "Сэлэнгэ",
+        "C": "маягт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-0-1-OSR-1",
+    "group": 3,
+    "block": "3-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Маягтыг Сэлэнгэ Гантулгад илгээсэн.",
+      "candidate_spans": {
+        "A": "Маягтыг",
+        "B": "Сэлэнгэ",
+        "C": "Гантулгад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "3-1-0-SRO-1",
+    "group": 3,
+    "block": "3-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Батбаяр Энхбаярт хуудсыг өгсөн.",
+      "candidate_spans": {
+        "A": "Батбаяр",
+        "B": "Энхбаярт",
+        "C": "хуудсыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-0-SRO-0",
+    "group": 3,
+    "block": "3-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Батбаяр Энхбаярт хуудас өгсөн.",
+      "candidate_spans": {
+        "A": "Батбаяр",
+        "B": "Энхбаярт",
+        "C": "хуудас"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-0-RSO-1",
+    "group": 3,
+    "block": "3-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Энхбаярт Батбаяр хуудсыг өгсөн.",
+      "candidate_spans": {
+        "A": "Энхбаярт",
+        "B": "Батбаяр",
+        "C": "хуудсыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-0-RSO-0",
+    "group": 3,
+    "block": "3-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Энхбаярт Батбаяр хуудас өгсөн.",
+      "candidate_spans": {
+        "A": "Энхбаярт",
+        "B": "Батбаяр",
+        "C": "хуудас"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-0-OSR-1",
+    "group": 3,
+    "block": "3-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Хуудсыг Батбаяр Энхбаярт өгсөн.",
+      "candidate_spans": {
+        "A": "Хуудсыг",
+        "B": "Батбаяр",
+        "C": "Энхбаярт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "3-1-1-SRO-1",
+    "group": 3,
+    "block": "3-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Энхбаяр Батбаярт хуудсыг өгсөн.",
+      "candidate_spans": {
+        "A": "Энхбаяр",
+        "B": "Батбаярт",
+        "C": "хуудсыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-1-SRO-0",
+    "group": 3,
+    "block": "3-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Энхбаяр Батбаярт хуудас өгсөн.",
+      "candidate_spans": {
+        "A": "Энхбаяр",
+        "B": "Батбаярт",
+        "C": "хуудас"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-1-RSO-1",
+    "group": 3,
+    "block": "3-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Батбаярт Энхбаяр хуудсыг өгсөн.",
+      "candidate_spans": {
+        "A": "Батбаярт",
+        "B": "Энхбаяр",
+        "C": "хуудсыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-1-RSO-0",
+    "group": 3,
+    "block": "3-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Батбаярт Энхбаяр хуудас өгсөн.",
+      "candidate_spans": {
+        "A": "Батбаярт",
+        "B": "Энхбаяр",
+        "C": "хуудас"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "3-1-1-OSR-1",
+    "group": 3,
+    "block": "3-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Хуудсыг Энхбаяр Батбаярт өгсөн.",
+      "candidate_spans": {
+        "A": "Хуудсыг",
+        "B": "Энхбаяр",
+        "C": "Батбаярт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "4-0-0-SRO-1",
+    "group": 4,
+    "block": "4-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Од Бадамд төлбөрийг өгсөн.",
+      "candidate_spans": {
+        "A": "Од",
+        "B": "Бадамд",
+        "C": "төлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-0-SRO-0",
+    "group": 4,
+    "block": "4-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Од Бадамд төлбөр өгсөн.",
+      "candidate_spans": {
+        "A": "Од",
+        "B": "Бадамд",
+        "C": "төлбөр"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-0-RSO-1",
+    "group": 4,
+    "block": "4-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Бадамд Од төлбөрийг өгсөн.",
+      "candidate_spans": {
+        "A": "Бадамд",
+        "B": "Од",
+        "C": "төлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-0-RSO-0",
+    "group": 4,
+    "block": "4-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Бадамд Од төлбөр өгсөн.",
+      "candidate_spans": {
+        "A": "Бадамд",
+        "B": "Од",
+        "C": "төлбөр"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-0-OSR-1",
+    "group": 4,
+    "block": "4-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Төлбөрийг Од Бадамд өгсөн.",
+      "candidate_spans": {
+        "A": "Төлбөрийг",
+        "B": "Од",
+        "C": "Бадамд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "4-0-1-SRO-1",
+    "group": 4,
+    "block": "4-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Бадам Одод төлбөрийг өгсөн.",
+      "candidate_spans": {
+        "A": "Бадам",
+        "B": "Одод",
+        "C": "төлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-1-SRO-0",
+    "group": 4,
+    "block": "4-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Бадам Одод төлбөр өгсөн.",
+      "candidate_spans": {
+        "A": "Бадам",
+        "B": "Одод",
+        "C": "төлбөр"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-1-RSO-1",
+    "group": 4,
+    "block": "4-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Одод Бадам төлбөрийг өгсөн.",
+      "candidate_spans": {
+        "A": "Одод",
+        "B": "Бадам",
+        "C": "төлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-1-RSO-0",
+    "group": 4,
+    "block": "4-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Одод Бадам төлбөр өгсөн.",
+      "candidate_spans": {
+        "A": "Одод",
+        "B": "Бадам",
+        "C": "төлбөр"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-0-1-OSR-1",
+    "group": 4,
+    "block": "4-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Төлбөрийг Бадам Одод өгсөн.",
+      "candidate_spans": {
+        "A": "Төлбөрийг",
+        "B": "Бадам",
+        "C": "Одод"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "4-1-0-SRO-1",
+    "group": 4,
+    "block": "4-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Халиун Тэнгист илтгэлийг явуулсан.",
+      "candidate_spans": {
+        "A": "Халиун",
+        "B": "Тэнгист",
+        "C": "илтгэлийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-0-SRO-0",
+    "group": 4,
+    "block": "4-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Халиун Тэнгист илтгэл явуулсан.",
+      "candidate_spans": {
+        "A": "Халиун",
+        "B": "Тэнгист",
+        "C": "илтгэл"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-0-RSO-1",
+    "group": 4,
+    "block": "4-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Тэнгист Халиун илтгэлийг явуулсан.",
+      "candidate_spans": {
+        "A": "Тэнгист",
+        "B": "Халиун",
+        "C": "илтгэлийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-0-RSO-0",
+    "group": 4,
+    "block": "4-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Тэнгист Халиун илтгэл явуулсан.",
+      "candidate_spans": {
+        "A": "Тэнгист",
+        "B": "Халиун",
+        "C": "илтгэл"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-0-OSR-1",
+    "group": 4,
+    "block": "4-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Илтгэлийг Халиун Тэнгист явуулсан.",
+      "candidate_spans": {
+        "A": "Илтгэлийг",
+        "B": "Халиун",
+        "C": "Тэнгист"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "4-1-1-SRO-1",
+    "group": 4,
+    "block": "4-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Тэнгис Халиунд илтгэлийг явуулсан.",
+      "candidate_spans": {
+        "A": "Тэнгис",
+        "B": "Халиунд",
+        "C": "илтгэлийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-1-SRO-0",
+    "group": 4,
+    "block": "4-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Тэнгис Халиунд илтгэл явуулсан.",
+      "candidate_spans": {
+        "A": "Тэнгис",
+        "B": "Халиунд",
+        "C": "илтгэл"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-1-RSO-1",
+    "group": 4,
+    "block": "4-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Халиунд Тэнгис илтгэлийг явуулсан.",
+      "candidate_spans": {
+        "A": "Халиунд",
+        "B": "Тэнгис",
+        "C": "илтгэлийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-1-RSO-0",
+    "group": 4,
+    "block": "4-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Халиунд Тэнгис илтгэл явуулсан.",
+      "candidate_spans": {
+        "A": "Халиунд",
+        "B": "Тэнгис",
+        "C": "илтгэл"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "4-1-1-OSR-1",
+    "group": 4,
+    "block": "4-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Илтгэлийг Тэнгис Халиунд явуулсан.",
+      "candidate_spans": {
+        "A": "Илтгэлийг",
+        "B": "Тэнгис",
+        "C": "Халиунд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "5-0-0-SRO-1",
+    "group": 5,
+    "block": "5-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Батцэцэг Хонгорт цүнхийг явуулсан.",
+      "candidate_spans": {
+        "A": "Батцэцэг",
+        "B": "Хонгорт",
+        "C": "цүнхийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-0-SRO-0",
+    "group": 5,
+    "block": "5-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Батцэцэг Хонгорт цүнх явуулсан.",
+      "candidate_spans": {
+        "A": "Батцэцэг",
+        "B": "Хонгорт",
+        "C": "цүнх"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-0-RSO-1",
+    "group": 5,
+    "block": "5-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Хонгорт Батцэцэг цүнхийг явуулсан.",
+      "candidate_spans": {
+        "A": "Хонгорт",
+        "B": "Батцэцэг",
+        "C": "цүнхийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-0-RSO-0",
+    "group": 5,
+    "block": "5-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Хонгорт Батцэцэг цүнх явуулсан.",
+      "candidate_spans": {
+        "A": "Хонгорт",
+        "B": "Батцэцэг",
+        "C": "цүнх"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-0-OSR-1",
+    "group": 5,
+    "block": "5-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Цүнхийг Батцэцэг Хонгорт явуулсан.",
+      "candidate_spans": {
+        "A": "Цүнхийг",
+        "B": "Батцэцэг",
+        "C": "Хонгорт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "5-0-1-SRO-1",
+    "group": 5,
+    "block": "5-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Хонгор Батцэцэгт цүнхийг явуулсан.",
+      "candidate_spans": {
+        "A": "Хонгор",
+        "B": "Батцэцэгт",
+        "C": "цүнхийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-1-SRO-0",
+    "group": 5,
+    "block": "5-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Хонгор Батцэцэгт цүнх явуулсан.",
+      "candidate_spans": {
+        "A": "Хонгор",
+        "B": "Батцэцэгт",
+        "C": "цүнх"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-1-RSO-1",
+    "group": 5,
+    "block": "5-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Батцэцэгт Хонгор цүнхийг явуулсан.",
+      "candidate_spans": {
+        "A": "Батцэцэгт",
+        "B": "Хонгор",
+        "C": "цүнхийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-1-RSO-0",
+    "group": 5,
+    "block": "5-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Батцэцэгт Хонгор цүнх явуулсан.",
+      "candidate_spans": {
+        "A": "Батцэцэгт",
+        "B": "Хонгор",
+        "C": "цүнх"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-0-1-OSR-1",
+    "group": 5,
+    "block": "5-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Цүнхийг Хонгор Батцэцэгт явуулсан.",
+      "candidate_spans": {
+        "A": "Цүнхийг",
+        "B": "Хонгор",
+        "C": "Батцэцэгт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "5-1-0-SRO-1",
+    "group": 5,
+    "block": "5-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Амарсанаа Сайханд толийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Амарсанаа",
+        "B": "Сайханд",
+        "C": "толийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-0-SRO-0",
+    "group": 5,
+    "block": "5-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Амарсанаа Сайханд толь үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Амарсанаа",
+        "B": "Сайханд",
+        "C": "толь"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-0-RSO-1",
+    "group": 5,
+    "block": "5-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Сайханд Амарсанаа толийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Сайханд",
+        "B": "Амарсанаа",
+        "C": "толийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-0-RSO-0",
+    "group": 5,
+    "block": "5-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Сайханд Амарсанаа толь үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Сайханд",
+        "B": "Амарсанаа",
+        "C": "толь"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-0-OSR-1",
+    "group": 5,
+    "block": "5-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Толийг Амарсанаа Сайханд үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Толийг",
+        "B": "Амарсанаа",
+        "C": "Сайханд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "5-1-1-SRO-1",
+    "group": 5,
+    "block": "5-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Сайхан Амарсанаад толийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Сайхан",
+        "B": "Амарсанаад",
+        "C": "толийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-1-SRO-0",
+    "group": 5,
+    "block": "5-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Сайхан Амарсанаад толь үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Сайхан",
+        "B": "Амарсанаад",
+        "C": "толь"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-1-RSO-1",
+    "group": 5,
+    "block": "5-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Амарсанаад Сайхан толийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Амарсанаад",
+        "B": "Сайхан",
+        "C": "толийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-1-RSO-0",
+    "group": 5,
+    "block": "5-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Амарсанаад Сайхан толь үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Амарсанаад",
+        "B": "Сайхан",
+        "C": "толь"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "5-1-1-OSR-1",
+    "group": 5,
+    "block": "5-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Толийг Сайхан Амарсанаад үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Толийг",
+        "B": "Сайхан",
+        "C": "Амарсанаад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "6-0-0-SRO-1",
+    "group": 6,
+    "block": "6-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Батзориг Маралд хөтөлбөрийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Батзориг",
+        "B": "Маралд",
+        "C": "хөтөлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-0-SRO-0",
+    "group": 6,
+    "block": "6-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Батзориг Маралд хөтөлбөр үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Батзориг",
+        "B": "Маралд",
+        "C": "хөтөлбөр"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-0-RSO-1",
+    "group": 6,
+    "block": "6-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Маралд Батзориг хөтөлбөрийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Маралд",
+        "B": "Батзориг",
+        "C": "хөтөлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-0-RSO-0",
+    "group": 6,
+    "block": "6-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Маралд Батзориг хөтөлбөр үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Маралд",
+        "B": "Батзориг",
+        "C": "хөтөлбөр"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-0-OSR-1",
+    "group": 6,
+    "block": "6-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Хөтөлбөрийг Батзориг Маралд үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Хөтөлбөрийг",
+        "B": "Батзориг",
+        "C": "Маралд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "6-0-1-SRO-1",
+    "group": 6,
+    "block": "6-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Марал Батзоригт хөтөлбөрийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Марал",
+        "B": "Батзоригт",
+        "C": "хөтөлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-1-SRO-0",
+    "group": 6,
+    "block": "6-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Марал Батзоригт хөтөлбөр үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Марал",
+        "B": "Батзоригт",
+        "C": "хөтөлбөр"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-1-RSO-1",
+    "group": 6,
+    "block": "6-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Батзоригт Марал хөтөлбөрийг үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Батзоригт",
+        "B": "Марал",
+        "C": "хөтөлбөрийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-1-RSO-0",
+    "group": 6,
+    "block": "6-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Батзоригт Марал хөтөлбөр үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Батзоригт",
+        "B": "Марал",
+        "C": "хөтөлбөр"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-0-1-OSR-1",
+    "group": 6,
+    "block": "6-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Хөтөлбөрийг Марал Батзоригт үзүүлсэн.",
+      "candidate_spans": {
+        "A": "Хөтөлбөрийг",
+        "B": "Марал",
+        "C": "Батзоригт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "6-1-0-SRO-1",
+    "group": 6,
+    "block": "6-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Энхтуяа Алдарт төслийг илгээсэн.",
+      "candidate_spans": {
+        "A": "Энхтуяа",
+        "B": "Алдарт",
+        "C": "төслийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-0-SRO-0",
+    "group": 6,
+    "block": "6-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Энхтуяа Алдарт төсөл илгээсэн.",
+      "candidate_spans": {
+        "A": "Энхтуяа",
+        "B": "Алдарт",
+        "C": "төсөл"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-0-RSO-1",
+    "group": 6,
+    "block": "6-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Алдарт Энхтуяа төслийг илгээсэн.",
+      "candidate_spans": {
+        "A": "Алдарт",
+        "B": "Энхтуяа",
+        "C": "төслийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-0-RSO-0",
+    "group": 6,
+    "block": "6-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Алдарт Энхтуяа төсөл илгээсэн.",
+      "candidate_spans": {
+        "A": "Алдарт",
+        "B": "Энхтуяа",
+        "C": "төсөл"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-0-OSR-1",
+    "group": 6,
+    "block": "6-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Төслийг Энхтуяа Алдарт илгээсэн.",
+      "candidate_spans": {
+        "A": "Төслийг",
+        "B": "Энхтуяа",
+        "C": "Алдарт"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "6-1-1-SRO-1",
+    "group": 6,
+    "block": "6-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Алдар Энхтуяад төслийг илгээсэн.",
+      "candidate_spans": {
+        "A": "Алдар",
+        "B": "Энхтуяад",
+        "C": "төслийг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-1-SRO-0",
+    "group": 6,
+    "block": "6-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Алдар Энхтуяад төсөл илгээсэн.",
+      "candidate_spans": {
+        "A": "Алдар",
+        "B": "Энхтуяад",
+        "C": "төсөл"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-1-RSO-1",
+    "group": 6,
+    "block": "6-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Энхтуяад Алдар төслийг илгээсэн.",
+      "candidate_spans": {
+        "A": "Энхтуяад",
+        "B": "Алдар",
+        "C": "төслийг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-1-RSO-0",
+    "group": 6,
+    "block": "6-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Энхтуяад Алдар төсөл илгээсэн.",
+      "candidate_spans": {
+        "A": "Энхтуяад",
+        "B": "Алдар",
+        "C": "төсөл"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "6-1-1-OSR-1",
+    "group": 6,
+    "block": "6-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Төслийг Алдар Энхтуяад илгээсэн.",
+      "candidate_spans": {
+        "A": "Төслийг",
+        "B": "Алдар",
+        "C": "Энхтуяад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "7-0-0-SRO-1",
+    "group": 7,
+    "block": "7-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Даваа Хатанд зөвлөгөөг илгээсэн.",
+      "candidate_spans": {
+        "A": "Даваа",
+        "B": "Хатанд",
+        "C": "зөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-0-SRO-0",
+    "group": 7,
+    "block": "7-0",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Даваа Хатанд зөвлөгөө илгээсэн.",
+      "candidate_spans": {
+        "A": "Даваа",
+        "B": "Хатанд",
+        "C": "зөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-0-RSO-1",
+    "group": 7,
+    "block": "7-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Хатанд Даваа зөвлөгөөг илгээсэн.",
+      "candidate_spans": {
+        "A": "Хатанд",
+        "B": "Даваа",
+        "C": "зөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-0-RSO-0",
+    "group": 7,
+    "block": "7-0",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Хатанд Даваа зөвлөгөө илгээсэн.",
+      "candidate_spans": {
+        "A": "Хатанд",
+        "B": "Даваа",
+        "C": "зөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-0-OSR-1",
+    "group": 7,
+    "block": "7-0",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Зөвлөгөөг Даваа Хатанд илгээсэн.",
+      "candidate_spans": {
+        "A": "Зөвлөгөөг",
+        "B": "Даваа",
+        "C": "Хатанд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "7-0-1-SRO-1",
+    "group": 7,
+    "block": "7-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Хатан Даваад зөвлөгөөг илгээсэн.",
+      "candidate_spans": {
+        "A": "Хатан",
+        "B": "Даваад",
+        "C": "зөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-1-SRO-0",
+    "group": 7,
+    "block": "7-0",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Хатан Даваад зөвлөгөө илгээсэн.",
+      "candidate_spans": {
+        "A": "Хатан",
+        "B": "Даваад",
+        "C": "зөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-1-RSO-1",
+    "group": 7,
+    "block": "7-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Даваад Хатан зөвлөгөөг илгээсэн.",
+      "candidate_spans": {
+        "A": "Даваад",
+        "B": "Хатан",
+        "C": "зөвлөгөөг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-1-RSO-0",
+    "group": 7,
+    "block": "7-0",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Даваад Хатан зөвлөгөө илгээсэн.",
+      "candidate_spans": {
+        "A": "Даваад",
+        "B": "Хатан",
+        "C": "зөвлөгөө"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-0-1-OSR-1",
+    "group": 7,
+    "block": "7-0",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Зөвлөгөөг Хатан Даваад илгээсэн.",
+      "candidate_spans": {
+        "A": "Зөвлөгөөг",
+        "B": "Хатан",
+        "C": "Даваад"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "7-1-0-SRO-1",
+    "group": 7,
+    "block": "7-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Хүрэл Самданд саналыг өгсөн.",
+      "candidate_spans": {
+        "A": "Хүрэл",
+        "B": "Самданд",
+        "C": "саналыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-0-SRO-0",
+    "group": 7,
+    "block": "7-1",
+    "swap": 0,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Хүрэл Самданд санал өгсөн.",
+      "candidate_spans": {
+        "A": "Хүрэл",
+        "B": "Самданд",
+        "C": "санал"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-0-RSO-1",
+    "group": 7,
+    "block": "7-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Самданд Хүрэл саналыг өгсөн.",
+      "candidate_spans": {
+        "A": "Самданд",
+        "B": "Хүрэл",
+        "C": "саналыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-0-RSO-0",
+    "group": 7,
+    "block": "7-1",
+    "swap": 0,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Самданд Хүрэл санал өгсөн.",
+      "candidate_spans": {
+        "A": "Самданд",
+        "B": "Хүрэл",
+        "C": "санал"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-0-OSR-1",
+    "group": 7,
+    "block": "7-1",
+    "swap": 0,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Саналыг Хүрэл Самданд өгсөн.",
+      "candidate_spans": {
+        "A": "Саналыг",
+        "B": "Хүрэл",
+        "C": "Самданд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  },
+  {
+    "id": "7-1-1-SRO-1",
+    "group": 7,
+    "block": "7-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": true,
+    "input": {
+      "sentence": "Самдан Хүрэлд саналыг өгсөн.",
+      "candidate_spans": {
+        "A": "Самдан",
+        "B": "Хүрэлд",
+        "C": "саналыг"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-1-SRO-0",
+    "group": 7,
+    "block": "7-1",
+    "swap": 1,
+    "order": "SRO",
+    "marked": false,
+    "input": {
+      "sentence": "Самдан Хүрэлд санал өгсөн.",
+      "candidate_spans": {
+        "A": "Самдан",
+        "B": "Хүрэлд",
+        "C": "санал"
+      }
+    },
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-1-RSO-1",
+    "group": 7,
+    "block": "7-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": true,
+    "input": {
+      "sentence": "Хүрэлд Самдан саналыг өгсөн.",
+      "candidate_spans": {
+        "A": "Хүрэлд",
+        "B": "Самдан",
+        "C": "саналыг"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-1-RSO-0",
+    "group": 7,
+    "block": "7-1",
+    "swap": 1,
+    "order": "RSO",
+    "marked": false,
+    "input": {
+      "sentence": "Хүрэлд Самдан санал өгсөн.",
+      "candidate_spans": {
+        "A": "Хүрэлд",
+        "B": "Самдан",
+        "C": "санал"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C"
+    }
+  },
+  {
+    "id": "7-1-1-OSR-1",
+    "group": 7,
+    "block": "7-1",
+    "swap": 1,
+    "order": "OSR",
+    "marked": true,
+    "input": {
+      "sentence": "Саналыг Самдан Хүрэлд өгсөн.",
+      "candidate_spans": {
+        "A": "Саналыг",
+        "B": "Самдан",
+        "C": "Хүрэлд"
+      }
+    },
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A"
+    }
+  }
+]

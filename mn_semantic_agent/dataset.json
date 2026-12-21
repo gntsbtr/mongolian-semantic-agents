@@ -1,0 +1,1166 @@
+{
+  "source": {
+    "roles": [
+      {
+        "id": "source-roles-0-0",
+        "split": "source-roles",
+        "sentence": "Болд Сараад ном өгсөн.",
+        "spans": {
+          "A": "Болд",
+          "B": "Сараад",
+          "C": "ном"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "source-roles-0-1",
+        "split": "source-roles",
+        "sentence": "Болдод Бат ном явуулсан.",
+        "spans": {
+          "A": "Болдод",
+          "B": "Бат",
+          "C": "ном"
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "RSO",
+        "condition": "affirmed",
+        "verb_family": 1
+      },
+      {
+        "id": "source-roles-0-2",
+        "split": "source-roles",
+        "sentence": "Бат Сараад ном өгсөн.",
+        "spans": {
+          "A": "Бат",
+          "B": "Сараад",
+          "C": "ном"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "source-roles-0-3",
+        "split": "source-roles",
+        "sentence": "Болдод Дорж захидал явуулсан.",
+        "spans": {
+          "A": "Болдод",
+          "B": "Дорж",
+          "C": "захидал"
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "RSO",
+        "condition": "affirmed",
+        "verb_family": 1
+      }
+    ],
+    "polarity": [
+      {
+        "id": "source-polarity-0-10",
+        "split": "source-polarity",
+        "sentence": "Сараа Батад захидал өгсөн.",
+        "spans": {
+          "A": "Сараа",
+          "B": "Батад",
+          "C": "захидал"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "source-polarity-0-11",
+        "split": "source-polarity",
+        "sentence": "Дорж Болдод ном өгөөгүй.",
+        "spans": {
+          "A": "Дорж",
+          "B": "Болдод",
+          "C": "ном"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "negated",
+        "verb_family": 0
+      },
+      {
+        "id": "source-polarity-0-12",
+        "split": "source-polarity",
+        "sentence": "Болд Доржид зураг явуулсан.",
+        "spans": {
+          "A": "Болд",
+          "B": "Доржид",
+          "C": "зураг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 1
+      },
+      {
+        "id": "source-polarity-0-13",
+        "split": "source-polarity",
+        "sentence": "Бат Болдод ном явуулаагүй.",
+        "spans": {
+          "A": "Бат",
+          "B": "Болдод",
+          "C": "ном"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "negated",
+        "verb_family": 1
+      }
+    ],
+    "modality": [
+      {
+        "id": "source-modality-0-20",
+        "split": "source-modality",
+        "sentence": "Дорж Батад зураг өгсөн.",
+        "spans": {
+          "A": "Дорж",
+          "B": "Батад",
+          "C": "зураг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "source-modality-0-21",
+        "split": "source-modality",
+        "sentence": "Сараа Болдод зураг өгсөн байж магадгүй.",
+        "spans": {
+          "A": "Сараа",
+          "B": "Болдод",
+          "C": "зураг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "order": "SRO",
+        "condition": "possible_affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "source-modality-0-22",
+        "split": "source-modality",
+        "sentence": "Дорж Батад захидал явуулсан.",
+        "spans": {
+          "A": "Дорж",
+          "B": "Батад",
+          "C": "захидал"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 1
+      },
+      {
+        "id": "source-modality-0-23",
+        "split": "source-modality",
+        "sentence": "Дорж Болдод зураг явуулсан байж магадгүй.",
+        "spans": {
+          "A": "Дорж",
+          "B": "Болдод",
+          "C": "зураг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "order": "SRO",
+        "condition": "possible_affirmed",
+        "verb_family": 1
+      }
+    ]
+  },
+  "retain": {
+    "roles": [
+      {
+        "id": "retain-roles-1-0",
+        "split": "retain-roles",
+        "sentence": "Энх Сүрэнд дэвтэр өгсөн.",
+        "spans": {
+          "A": "Энх",
+          "B": "Сүрэнд",
+          "C": "дэвтэр"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "retain-roles-1-1",
+        "split": "retain-roles",
+        "sentence": "Оюунд Сүрэн бичиг явуулсан.",
+        "spans": {
+          "A": "Оюунд",
+          "B": "Сүрэн",
+          "C": "бичиг"
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "RSO",
+        "condition": "affirmed",
+        "verb_family": 1
+      },
+      {
+        "id": "retain-roles-1-2",
+        "split": "retain-roles",
+        "sentence": "Туяад Оюун бэлэг өгсөн.",
+        "spans": {
+          "A": "Туяад",
+          "B": "Оюун",
+          "C": "бэлэг"
+        },
+        "gold": {
+          "agent": "B",
+          "recipient": "A",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "RSO",
+        "condition": "affirmed",
+        "verb_family": 0
+      }
+    ],
+    "polarity": [
+      {
+        "id": "retain-polarity-1-10",
+        "split": "retain-polarity",
+        "sentence": "Туяа Оюунд дэвтэр өгсөн.",
+        "spans": {
+          "A": "Туяа",
+          "B": "Оюунд",
+          "C": "дэвтэр"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "retain-polarity-1-11",
+        "split": "retain-polarity",
+        "sentence": "Сүрэн Оюунд дэвтэр явуулаагүй.",
+        "spans": {
+          "A": "Сүрэн",
+          "B": "Оюунд",
+          "C": "дэвтэр"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "negated",
+        "verb_family": 1
+      },
+      {
+        "id": "retain-polarity-1-12",
+        "split": "retain-polarity",
+        "sentence": "Сүрэн Туяад бэлэг өгөөгүй.",
+        "spans": {
+          "A": "Сүрэн",
+          "B": "Туяад",
+          "C": "бэлэг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "negated",
+        "verb_family": 0
+      }
+    ],
+    "modality": [
+      {
+        "id": "retain-modality-1-20",
+        "split": "retain-modality",
+        "sentence": "Энх Туяад дэвтэр өгсөн.",
+        "spans": {
+          "A": "Энх",
+          "B": "Туяад",
+          "C": "дэвтэр"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "order": "SRO",
+        "condition": "affirmed",
+        "verb_family": 0
+      },
+      {
+        "id": "retain-modality-1-21",
+        "split": "retain-modality",
+        "sentence": "Туяа Оюунд бэлэг явуулсан байж магадгүй.",
+        "spans": {
+          "A": "Туяа",
+          "B": "Оюунд",
+          "C": "бэлэг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "order": "SRO",
+        "condition": "possible_affirmed",
+        "verb_family": 1
+      },
+      {
+        "id": "retain-modality-1-22",
+        "split": "retain-modality",
+        "sentence": "Оюун Сүрэнд бэлэг өгсөн байж магадгүй.",
+        "spans": {
+          "A": "Оюун",
+          "B": "Сүрэнд",
+          "C": "бэлэг"
+        },
+        "gold": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "order": "SRO",
+        "condition": "possible_affirmed",
+        "verb_family": 0
+      }
+    ]
+  },
+  "challenge": [
+    {
+      "id": "challenge-2-0",
+      "split": "challenge",
+      "sentence": "Түлхүүрийг Мөнх Ануд өгсөн.",
+      "spans": {
+        "A": "Түлхүүрийг",
+        "B": "Мөнх",
+        "C": "Ануд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "OSR",
+      "condition": "affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "challenge-2-1",
+      "split": "challenge",
+      "sentence": "Түлхүүрийг Билгүүн Баярт явуулаагүй байж магадгүй.",
+      "spans": {
+        "A": "Түлхүүрийг",
+        "B": "Билгүүн",
+        "C": "Баярт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_negated",
+      "verb_family": 1
+    },
+    {
+      "id": "challenge-2-2",
+      "split": "challenge",
+      "sentence": "Баярт Билгүүн түлхүүр өгөөгүй байж магадгүй.",
+      "spans": {
+        "A": "Баярт",
+        "B": "Билгүүн",
+        "C": "түлхүүр"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_negated",
+      "verb_family": 0
+    },
+    {
+      "id": "challenge-2-3",
+      "split": "challenge",
+      "sentence": "Баяр Билгүүнд баримт явуулсан байж магадгүй.",
+      "spans": {
+        "A": "Баяр",
+        "B": "Билгүүнд",
+        "C": "баримт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "SRO",
+      "condition": "possible_affirmed",
+      "verb_family": 1
+    }
+  ],
+  "gate": [
+    {
+      "id": "gate-3-0",
+      "split": "gate",
+      "sentence": "Бичлэгийг Тэмүүлэн Номинд явуулаагүй.",
+      "spans": {
+        "A": "Бичлэгийг",
+        "B": "Тэмүүлэн",
+        "C": "Номинд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "OSR",
+      "condition": "negated",
+      "verb_family": 1
+    },
+    {
+      "id": "gate-3-1",
+      "split": "gate",
+      "sentence": "Сэтгүүлийг Сондор Номинд өгөөгүй байж магадгүй.",
+      "spans": {
+        "A": "Сэтгүүлийг",
+        "B": "Сондор",
+        "C": "Номинд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_negated",
+      "verb_family": 0
+    },
+    {
+      "id": "gate-3-2",
+      "split": "gate",
+      "sentence": "Сондорт Тэмүүлэн сэтгүүл явуулаагүй байж магадгүй.",
+      "spans": {
+        "A": "Сондорт",
+        "B": "Тэмүүлэн",
+        "C": "сэтгүүл"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_negated",
+      "verb_family": 1
+    },
+    {
+      "id": "gate-3-3",
+      "split": "gate",
+      "sentence": "Тэмүүлэн Сондорт сэтгүүл өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Тэмүүлэн",
+        "B": "Сондорт",
+        "C": "сэтгүүл"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "SRO",
+      "condition": "possible_affirmed",
+      "verb_family": 0
+    }
+  ],
+  "smoke": [
+    {
+      "id": "smoke-4-0",
+      "split": "smoke",
+      "sentence": "Цолмон Гэрэлд гэрэл зураг өгсөн.",
+      "spans": {
+        "A": "Цолмон",
+        "B": "Гэрэлд",
+        "C": "гэрэл зураг"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "SRO",
+      "condition": "affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "smoke-4-1",
+      "split": "smoke",
+      "sentence": "Цэцэгт Алтан газрын зураг явуулаагүй.",
+      "spans": {
+        "A": "Цэцэгт",
+        "B": "Алтан",
+        "C": "газрын зураг"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "RSO",
+      "condition": "negated",
+      "verb_family": 1
+    },
+    {
+      "id": "smoke-4-2",
+      "split": "smoke",
+      "sentence": "Гэрэл зургийг Цолмон Алтанд өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Гэрэл зургийг",
+        "B": "Цолмон",
+        "C": "Алтанд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "smoke-4-3",
+      "split": "smoke",
+      "sentence": "Гэрэлд Цолмон гэрэл зураг явуулаагүй байж магадгүй.",
+      "spans": {
+        "A": "Гэрэлд",
+        "B": "Цолмон",
+        "C": "гэрэл зураг"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_negated",
+      "verb_family": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "test-5-0",
+      "split": "test",
+      "sentence": "Уянга Эрдэнэд тэмдэглэл өгсөн.",
+      "spans": {
+        "A": "Уянга",
+        "B": "Эрдэнэд",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "SRO",
+      "condition": "affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "test-5-1",
+      "split": "test",
+      "sentence": "Баясгалан Уянгад тэмдэглэл явуулаагүй.",
+      "spans": {
+        "A": "Баясгалан",
+        "B": "Уянгад",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "SRO",
+      "condition": "negated",
+      "verb_family": 1
+    },
+    {
+      "id": "test-5-2",
+      "split": "test",
+      "sentence": "Амар Эрдэнэд гэрчилгээ өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Амар",
+        "B": "Эрдэнэд",
+        "C": "гэрчилгээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "SRO",
+      "condition": "possible_affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "test-5-3",
+      "split": "test",
+      "sentence": "Баясгалан Эрдэнэд гэрчилгээ явуулаагүй байж магадгүй.",
+      "spans": {
+        "A": "Баясгалан",
+        "B": "Эрдэнэд",
+        "C": "гэрчилгээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "SRO",
+      "condition": "possible_negated",
+      "verb_family": 1
+    },
+    {
+      "id": "test-5-4",
+      "split": "test",
+      "sentence": "Эрдэнэд Амар тэмдэглэл өгсөн.",
+      "spans": {
+        "A": "Эрдэнэд",
+        "B": "Амар",
+        "C": "тэмдэглэл"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "RSO",
+      "condition": "affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "test-5-5",
+      "split": "test",
+      "sentence": "Уянгад Баясгалан захиа явуулаагүй.",
+      "spans": {
+        "A": "Уянгад",
+        "B": "Баясгалан",
+        "C": "захиа"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "RSO",
+      "condition": "negated",
+      "verb_family": 1
+    },
+    {
+      "id": "test-5-6",
+      "split": "test",
+      "sentence": "Эрдэнэд Уянга захиа өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Эрдэнэд",
+        "B": "Уянга",
+        "C": "захиа"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "test-5-7",
+      "split": "test",
+      "sentence": "Эрдэнэд Баясгалан захиа явуулаагүй байж магадгүй.",
+      "spans": {
+        "A": "Эрдэнэд",
+        "B": "Баясгалан",
+        "C": "захиа"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_negated",
+      "verb_family": 1
+    },
+    {
+      "id": "test-5-8",
+      "split": "test",
+      "sentence": "Тэмдэглэлийг Эрдэнэ Баясгаланд өгсөн.",
+      "spans": {
+        "A": "Тэмдэглэлийг",
+        "B": "Эрдэнэ",
+        "C": "Баясгаланд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "OSR",
+      "condition": "affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "test-5-9",
+      "split": "test",
+      "sentence": "Тэмдэглэлийг Баясгалан Уянгад явуулаагүй.",
+      "spans": {
+        "A": "Тэмдэглэлийг",
+        "B": "Баясгалан",
+        "C": "Уянгад"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "OSR",
+      "condition": "negated",
+      "verb_family": 1
+    },
+    {
+      "id": "test-5-10",
+      "split": "test",
+      "sentence": "Гэрчилгээг Баясгалан Амарт өгсөн байж магадгүй.",
+      "spans": {
+        "A": "Гэрчилгээг",
+        "B": "Баясгалан",
+        "C": "Амарт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_affirmed",
+      "verb_family": 0
+    },
+    {
+      "id": "test-5-11",
+      "split": "test",
+      "sentence": "Захиаг Амар Уянгад явуулаагүй байж магадгүй.",
+      "spans": {
+        "A": "Захиаг",
+        "B": "Амар",
+        "C": "Уянгад"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_negated",
+      "verb_family": 1
+    },
+    {
+      "id": "test-6-0",
+      "split": "test",
+      "sentence": "Отгон Мишээлд хүснэгт үзүүлсэн.",
+      "spans": {
+        "A": "Отгон",
+        "B": "Мишээлд",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "SRO",
+      "condition": "affirmed",
+      "verb_family": 2
+    },
+    {
+      "id": "test-6-1",
+      "split": "test",
+      "sentence": "Отгон Мишээлд мэдээ илгээгээгүй.",
+      "spans": {
+        "A": "Отгон",
+        "B": "Мишээлд",
+        "C": "мэдээ"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "SRO",
+      "condition": "negated",
+      "verb_family": 3
+    },
+    {
+      "id": "test-6-2",
+      "split": "test",
+      "sentence": "Отгон Төгөлдөрт тайлан үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Отгон",
+        "B": "Төгөлдөрт",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "SRO",
+      "condition": "possible_affirmed",
+      "verb_family": 2
+    },
+    {
+      "id": "test-6-3",
+      "split": "test",
+      "sentence": "Солонго Отгонд хүснэгт илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Солонго",
+        "B": "Отгонд",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "A",
+        "recipient": "B",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "SRO",
+      "condition": "possible_negated",
+      "verb_family": 3
+    },
+    {
+      "id": "test-6-4",
+      "split": "test",
+      "sentence": "Төгөлдөрт Мишээл мэдээ үзүүлсэн.",
+      "spans": {
+        "A": "Төгөлдөрт",
+        "B": "Мишээл",
+        "C": "мэдээ"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "RSO",
+      "condition": "affirmed",
+      "verb_family": 2
+    },
+    {
+      "id": "test-6-5",
+      "split": "test",
+      "sentence": "Төгөлдөрт Отгон тайлан илгээгээгүй.",
+      "spans": {
+        "A": "Төгөлдөрт",
+        "B": "Отгон",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "RSO",
+      "condition": "negated",
+      "verb_family": 3
+    },
+    {
+      "id": "test-6-6",
+      "split": "test",
+      "sentence": "Отгонд Төгөлдөр хүснэгт үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Отгонд",
+        "B": "Төгөлдөр",
+        "C": "хүснэгт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_affirmed",
+      "verb_family": 2
+    },
+    {
+      "id": "test-6-7",
+      "split": "test",
+      "sentence": "Төгөлдөрт Отгон тайлан илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Төгөлдөрт",
+        "B": "Отгон",
+        "C": "тайлан"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "A",
+        "theme": "C",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "RSO",
+      "condition": "possible_negated",
+      "verb_family": 3
+    },
+    {
+      "id": "test-6-8",
+      "split": "test",
+      "sentence": "Хүснэгтийг Төгөлдөр Мишээлд үзүүлсэн.",
+      "spans": {
+        "A": "Хүснэгтийг",
+        "B": "Төгөлдөр",
+        "C": "Мишээлд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "positive",
+        "modality": "asserted"
+      },
+      "order": "OSR",
+      "condition": "affirmed",
+      "verb_family": 2
+    },
+    {
+      "id": "test-6-9",
+      "split": "test",
+      "sentence": "Мэдээг Отгон Төгөлдөрт илгээгээгүй.",
+      "spans": {
+        "A": "Мэдээг",
+        "B": "Отгон",
+        "C": "Төгөлдөрт"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "asserted"
+      },
+      "order": "OSR",
+      "condition": "negated",
+      "verb_family": 3
+    },
+    {
+      "id": "test-6-10",
+      "split": "test",
+      "sentence": "Мэдээг Отгон Солонгод үзүүлсэн байж магадгүй.",
+      "spans": {
+        "A": "Мэдээг",
+        "B": "Отгон",
+        "C": "Солонгод"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "positive",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_affirmed",
+      "verb_family": 2
+    },
+    {
+      "id": "test-6-11",
+      "split": "test",
+      "sentence": "Тайланг Солонго Мишээлд илгээгээгүй байж магадгүй.",
+      "spans": {
+        "A": "Тайланг",
+        "B": "Солонго",
+        "C": "Мишээлд"
+      },
+      "gold": {
+        "agent": "B",
+        "recipient": "C",
+        "theme": "A",
+        "polarity": "negative",
+        "modality": "possible"
+      },
+      "order": "OSR",
+      "condition": "possible_negated",
+      "verb_family": 3
+    }
+  ]
+}

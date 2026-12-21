@@ -1,0 +1,58 @@
+﻿split,id,sentence,agent,recipient,theme,polarity,modality
+source-roles,source-roles-0-0,Болд Сараад ном өгсөн.,Болд,Сараад,ном,positive,asserted
+source-roles,source-roles-0-1,Болдод Бат ном явуулсан.,Бат,Болдод,ном,positive,asserted
+source-roles,source-roles-0-2,Бат Сараад ном өгсөн.,Бат,Сараад,ном,positive,asserted
+source-roles,source-roles-0-3,Болдод Дорж захидал явуулсан.,Дорж,Болдод,захидал,positive,asserted
+source-polarity,source-polarity-0-10,Сараа Батад захидал өгсөн.,Сараа,Батад,захидал,positive,asserted
+source-polarity,source-polarity-0-11,Дорж Болдод ном өгөөгүй.,Дорж,Болдод,ном,negative,asserted
+source-polarity,source-polarity-0-12,Болд Доржид зураг явуулсан.,Болд,Доржид,зураг,positive,asserted
+source-polarity,source-polarity-0-13,Бат Болдод ном явуулаагүй.,Бат,Болдод,ном,negative,asserted
+source-modality,source-modality-0-20,Дорж Батад зураг өгсөн.,Дорж,Батад,зураг,positive,asserted
+source-modality,source-modality-0-21,Сараа Болдод зураг өгсөн байж магадгүй.,Сараа,Болдод,зураг,positive,possible
+source-modality,source-modality-0-22,Дорж Батад захидал явуулсан.,Дорж,Батад,захидал,positive,asserted
+source-modality,source-modality-0-23,Дорж Болдод зураг явуулсан байж магадгүй.,Дорж,Болдод,зураг,positive,possible
+retain-roles,retain-roles-1-0,Энх Сүрэнд дэвтэр өгсөн.,Энх,Сүрэнд,дэвтэр,positive,asserted
+retain-roles,retain-roles-1-1,Оюунд Сүрэн бичиг явуулсан.,Сүрэн,Оюунд,бичиг,positive,asserted
+retain-roles,retain-roles-1-2,Туяад Оюун бэлэг өгсөн.,Оюун,Туяад,бэлэг,positive,asserted
+retain-polarity,retain-polarity-1-10,Туяа Оюунд дэвтэр өгсөн.,Туяа,Оюунд,дэвтэр,positive,asserted
+retain-polarity,retain-polarity-1-11,Сүрэн Оюунд дэвтэр явуулаагүй.,Сүрэн,Оюунд,дэвтэр,negative,asserted
+retain-polarity,retain-polarity-1-12,Сүрэн Туяад бэлэг өгөөгүй.,Сүрэн,Туяад,бэлэг,negative,asserted
+retain-modality,retain-modality-1-20,Энх Туяад дэвтэр өгсөн.,Энх,Туяад,дэвтэр,positive,asserted
+retain-modality,retain-modality-1-21,Туяа Оюунд бэлэг явуулсан байж магадгүй.,Туяа,Оюунд,бэлэг,positive,possible
+retain-modality,retain-modality-1-22,Оюун Сүрэнд бэлэг өгсөн байж магадгүй.,Оюун,Сүрэнд,бэлэг,positive,possible
+challenge,challenge-2-0,Түлхүүрийг Мөнх Ануд өгсөн.,Мөнх,Ануд,Түлхүүрийг,positive,asserted
+challenge,challenge-2-1,Түлхүүрийг Билгүүн Баярт явуулаагүй байж магадгүй.,Билгүүн,Баярт,Түлхүүрийг,negative,possible
+challenge,challenge-2-2,Баярт Билгүүн түлхүүр өгөөгүй байж магадгүй.,Билгүүн,Баярт,түлхүүр,negative,possible
+challenge,challenge-2-3,Баяр Билгүүнд баримт явуулсан байж магадгүй.,Баяр,Билгүүнд,баримт,positive,possible
+gate,gate-3-0,Бичлэгийг Тэмүүлэн Номинд явуулаагүй.,Тэмүүлэн,Номинд,Бичлэгийг,negative,asserted
+gate,gate-3-1,Сэтгүүлийг Сондор Номинд өгөөгүй байж магадгүй.,Сондор,Номинд,Сэтгүүлийг,negative,possible
+gate,gate-3-2,Сондорт Тэмүүлэн сэтгүүл явуулаагүй байж магадгүй.,Тэмүүлэн,Сондорт,сэтгүүл,negative,possible
+gate,gate-3-3,Тэмүүлэн Сондорт сэтгүүл өгсөн байж магадгүй.,Тэмүүлэн,Сондорт,сэтгүүл,positive,possible
+smoke,smoke-4-0,Цолмон Гэрэлд гэрэл зураг өгсөн.,Цолмон,Гэрэлд,гэрэл зураг,positive,asserted
+smoke,smoke-4-1,Цэцэгт Алтан газрын зураг явуулаагүй.,Алтан,Цэцэгт,газрын зураг,negative,asserted
+smoke,smoke-4-2,Гэрэл зургийг Цолмон Алтанд өгсөн байж магадгүй.,Цолмон,Алтанд,Гэрэл зургийг,positive,possible
+smoke,smoke-4-3,Гэрэлд Цолмон гэрэл зураг явуулаагүй байж магадгүй.,Цолмон,Гэрэлд,гэрэл зураг,negative,possible
+test,test-5-0,Уянга Эрдэнэд тэмдэглэл өгсөн.,Уянга,Эрдэнэд,тэмдэглэл,positive,asserted
+test,test-5-1,Баясгалан Уянгад тэмдэглэл явуулаагүй.,Баясгалан,Уянгад,тэмдэглэл,negative,asserted
+test,test-5-2,Амар Эрдэнэд гэрчилгээ өгсөн байж магадгүй.,Амар,Эрдэнэд,гэрчилгээ,positive,possible
+test,test-5-3,Баясгалан Эрдэнэд гэрчилгээ явуулаагүй байж магадгүй.,Баясгалан,Эрдэнэд,гэрчилгээ,negative,possible
+test,test-5-4,Эрдэнэд Амар тэмдэглэл өгсөн.,Амар,Эрдэнэд,тэмдэглэл,positive,asserted
+test,test-5-5,Уянгад Баясгалан захиа явуулаагүй.,Баясгалан,Уянгад,захиа,negative,asserted
+test,test-5-6,Эрдэнэд Уянга захиа өгсөн байж магадгүй.,Уянга,Эрдэнэд,захиа,positive,possible
+test,test-5-7,Эрдэнэд Баясгалан захиа явуулаагүй байж магадгүй.,Баясгалан,Эрдэнэд,захиа,negative,possible
+test,test-5-8,Тэмдэглэлийг Эрдэнэ Баясгаланд өгсөн.,Эрдэнэ,Баясгаланд,Тэмдэглэлийг,positive,asserted
+test,test-5-9,Тэмдэглэлийг Баясгалан Уянгад явуулаагүй.,Баясгалан,Уянгад,Тэмдэглэлийг,negative,asserted
+test,test-5-10,Гэрчилгээг Баясгалан Амарт өгсөн байж магадгүй.,Баясгалан,Амарт,Гэрчилгээг,positive,possible
+test,test-5-11,Захиаг Амар Уянгад явуулаагүй байж магадгүй.,Амар,Уянгад,Захиаг,negative,possible
+test,test-6-0,Отгон Мишээлд хүснэгт үзүүлсэн.,Отгон,Мишээлд,хүснэгт,positive,asserted
+test,test-6-1,Отгон Мишээлд мэдээ илгээгээгүй.,Отгон,Мишээлд,мэдээ,negative,asserted
+test,test-6-2,Отгон Төгөлдөрт тайлан үзүүлсэн байж магадгүй.,Отгон,Төгөлдөрт,тайлан,positive,possible
+test,test-6-3,Солонго Отгонд хүснэгт илгээгээгүй байж магадгүй.,Солонго,Отгонд,хүснэгт,negative,possible
+test,test-6-4,Төгөлдөрт Мишээл мэдээ үзүүлсэн.,Мишээл,Төгөлдөрт,мэдээ,positive,asserted
+test,test-6-5,Төгөлдөрт Отгон тайлан илгээгээгүй.,Отгон,Төгөлдөрт,тайлан,negative,asserted
+test,test-6-6,Отгонд Төгөлдөр хүснэгт үзүүлсэн байж магадгүй.,Төгөлдөр,Отгонд,хүснэгт,positive,possible
+test,test-6-7,Төгөлдөрт Отгон тайлан илгээгээгүй байж магадгүй.,Отгон,Төгөлдөрт,тайлан,negative,possible
+test,test-6-8,Хүснэгтийг Төгөлдөр Мишээлд үзүүлсэн.,Төгөлдөр,Мишээлд,Хүснэгтийг,positive,asserted
+test,test-6-9,Мэдээг Отгон Төгөлдөрт илгээгээгүй.,Отгон,Төгөлдөрт,Мэдээг,negative,asserted
+test,test-6-10,Мэдээг Отгон Солонгод үзүүлсэн байж магадгүй.,Отгон,Солонгод,Мэдээг,positive,possible
+test,test-6-11,Тайланг Солонго Мишээлд илгээгээгүй байж магадгүй.,Солонго,Мишээлд,Тайланг,negative,possible

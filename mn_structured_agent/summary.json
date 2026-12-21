@@ -1,0 +1,416 @@
+{
+  "results": {
+    "position_initial": {
+      "all": {
+        "correct": 64,
+        "n": 160
+      },
+      "marked": {
+        "correct": 32,
+        "n": 96
+      },
+      "unmarked": {
+        "correct": 32,
+        "n": 64
+      },
+      "orders": {
+        "SRO": {
+          "correct": 64,
+          "n": 64
+        },
+        "RSO": {
+          "correct": 0,
+          "n": 64
+        },
+        "OSR": {
+          "correct": 0,
+          "n": 32
+        }
+      },
+      "groups": {
+        "0": {
+          "correct": 8,
+          "n": 20
+        },
+        "1": {
+          "correct": 8,
+          "n": 20
+        },
+        "2": {
+          "correct": 8,
+          "n": 20
+        },
+        "3": {
+          "correct": 8,
+          "n": 20
+        },
+        "4": {
+          "correct": 8,
+          "n": 20
+        },
+        "5": {
+          "correct": 8,
+          "n": 20
+        },
+        "6": {
+          "correct": 8,
+          "n": 20
+        },
+        "7": {
+          "correct": 8,
+          "n": 20
+        }
+      },
+      "complete_blocks": 0,
+      "n_blocks": 16
+    },
+    "position_updated": {
+      "all": {
+        "correct": 64,
+        "n": 160
+      },
+      "marked": {
+        "correct": 32,
+        "n": 96
+      },
+      "unmarked": {
+        "correct": 32,
+        "n": 64
+      },
+      "orders": {
+        "SRO": {
+          "correct": 0,
+          "n": 64
+        },
+        "RSO": {
+          "correct": 64,
+          "n": 64
+        },
+        "OSR": {
+          "correct": 0,
+          "n": 32
+        }
+      },
+      "groups": {
+        "0": {
+          "correct": 8,
+          "n": 20
+        },
+        "1": {
+          "correct": 8,
+          "n": 20
+        },
+        "2": {
+          "correct": 8,
+          "n": 20
+        },
+        "3": {
+          "correct": 8,
+          "n": 20
+        },
+        "4": {
+          "correct": 8,
+          "n": 20
+        },
+        "5": {
+          "correct": 8,
+          "n": 20
+        },
+        "6": {
+          "correct": 8,
+          "n": 20
+        },
+        "7": {
+          "correct": 8,
+          "n": 20
+        }
+      },
+      "complete_blocks": 0,
+      "n_blocks": 16
+    },
+    "suffix_initial": {
+      "all": {
+        "correct": 72,
+        "n": 160
+      },
+      "marked": {
+        "correct": 38,
+        "n": 96
+      },
+      "unmarked": {
+        "correct": 34,
+        "n": 64
+      },
+      "orders": {
+        "SRO": {
+          "correct": 37,
+          "n": 64
+        },
+        "RSO": {
+          "correct": 33,
+          "n": 64
+        },
+        "OSR": {
+          "correct": 2,
+          "n": 32
+        }
+      },
+      "groups": {
+        "0": {
+          "correct": 12,
+          "n": 20
+        },
+        "1": {
+          "correct": 11,
+          "n": 20
+        },
+        "2": {
+          "correct": 8,
+          "n": 20
+        },
+        "3": {
+          "correct": 4,
+          "n": 20
+        },
+        "4": {
+          "correct": 7,
+          "n": 20
+        },
+        "5": {
+          "correct": 8,
+          "n": 20
+        },
+        "6": {
+          "correct": 8,
+          "n": 20
+        },
+        "7": {
+          "correct": 14,
+          "n": 20
+        }
+      },
+      "complete_blocks": 0,
+      "n_blocks": 16
+    },
+    "suffix_updated": {
+      "all": {
+        "correct": 102,
+        "n": 160
+      },
+      "marked": {
+        "correct": 64,
+        "n": 96
+      },
+      "unmarked": {
+        "correct": 38,
+        "n": 64
+      },
+      "orders": {
+        "SRO": {
+          "correct": 44,
+          "n": 64
+        },
+        "RSO": {
+          "correct": 40,
+          "n": 64
+        },
+        "OSR": {
+          "correct": 18,
+          "n": 32
+        }
+      },
+      "groups": {
+        "0": {
+          "correct": 12,
+          "n": 20
+        },
+        "1": {
+          "correct": 15,
+          "n": 20
+        },
+        "2": {
+          "correct": 9,
+          "n": 20
+        },
+        "3": {
+          "correct": 8,
+          "n": 20
+        },
+        "4": {
+          "correct": 18,
+          "n": 20
+        },
+        "5": {
+          "correct": 10,
+          "n": 20
+        },
+        "6": {
+          "correct": 13,
+          "n": 20
+        },
+        "7": {
+          "correct": 17,
+          "n": 20
+        }
+      },
+      "complete_blocks": 4,
+      "n_blocks": 16
+    },
+    "combined_initial": {
+      "all": {
+        "correct": 80,
+        "n": 160
+      },
+      "marked": {
+        "correct": 40,
+        "n": 96
+      },
+      "unmarked": {
+        "correct": 40,
+        "n": 64
+      },
+      "orders": {
+        "SRO": {
+          "correct": 42,
+          "n": 64
+        },
+        "RSO": {
+          "correct": 38,
+          "n": 64
+        },
+        "OSR": {
+          "correct": 0,
+          "n": 32
+        }
+      },
+      "groups": {
+        "0": {
+          "correct": 12,
+          "n": 20
+        },
+        "1": {
+          "correct": 10,
+          "n": 20
+        },
+        "2": {
+          "correct": 8,
+          "n": 20
+        },
+        "3": {
+          "correct": 8,
+          "n": 20
+        },
+        "4": {
+          "correct": 10,
+          "n": 20
+        },
+        "5": {
+          "correct": 8,
+          "n": 20
+        },
+        "6": {
+          "correct": 8,
+          "n": 20
+        },
+        "7": {
+          "correct": 16,
+          "n": 20
+        }
+      },
+      "complete_blocks": 0,
+      "n_blocks": 16
+    },
+    "combined_updated": {
+      "all": {
+        "correct": 117,
+        "n": 160
+      },
+      "marked": {
+        "correct": 75,
+        "n": 96
+      },
+      "unmarked": {
+        "correct": 42,
+        "n": 64
+      },
+      "orders": {
+        "SRO": {
+          "correct": 36,
+          "n": 64
+        },
+        "RSO": {
+          "correct": 50,
+          "n": 64
+        },
+        "OSR": {
+          "correct": 31,
+          "n": 32
+        }
+      },
+      "groups": {
+        "0": {
+          "correct": 15,
+          "n": 20
+        },
+        "1": {
+          "correct": 15,
+          "n": 20
+        },
+        "2": {
+          "correct": 13,
+          "n": 20
+        },
+        "3": {
+          "correct": 12,
+          "n": 20
+        },
+        "4": {
+          "correct": 16,
+          "n": 20
+        },
+        "5": {
+          "correct": 12,
+          "n": 20
+        },
+        "6": {
+          "correct": 14,
+          "n": 20
+        },
+        "7": {
+          "correct": 20,
+          "n": 20
+        }
+      },
+      "complete_blocks": 5,
+      "n_blocks": 16
+    }
+  },
+  "combined_update": {
+    "improved": 43,
+    "regressed": 6,
+    "groups_delta": {
+      "0": 3,
+      "1": 5,
+      "2": 5,
+      "3": 4,
+      "4": 6,
+      "5": 4,
+      "6": 6,
+      "7": 4
+    }
+  },
+  "combined_vs_position": {
+    "improved": 67,
+    "regressed": 14,
+    "groups_delta": {
+      "0": 7,
+      "1": 7,
+      "2": 5,
+      "3": 4,
+      "4": 8,
+      "5": 4,
+      "6": 6,
+      "7": 12
+    }
+  }
+}

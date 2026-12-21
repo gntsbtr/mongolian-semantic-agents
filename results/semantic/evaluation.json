@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "test-5-0",
+    "sentence": "Уянга Эрдэнэд тэмдэглэл өгсөн.",
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C",
+      "polarity": "positive",
+      "modality": "asserted"
+    },
+    "order": "SRO",
+    "condition": "affirmed",
+    "familiar_predicate": true,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.2514054169878364,
+            "prompt_tokens": 206,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.418392250314355,
+            "prompt_tokens": 1207,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.7991696251556277,
+            "prompt_tokens": 551,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.7187341661192477,
+            "prompt_tokens": 173,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.43251337483525276,
+            "prompt_tokens": 143,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5966186658479273,
+            "prompt_tokens": 157,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.893309541977942,
+            "prompt_tokens": 309,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5286192079074681,
+            "prompt_tokens": 245,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.6138329589739442,
+            "prompt_tokens": 278,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.893309541977942,
+            "prompt_tokens": 309,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5286192079074681,
+            "prompt_tokens": 245,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.6138329589739442,
+            "prompt_tokens": 278,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.2983019589446485,
+            "prompt_tokens": 1024,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.696158125065267,
+            "prompt_tokens": 829,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.760725417174399,
+            "prompt_tokens": 866,
+            "output_tokens": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-6-1",
+    "sentence": "Отгон Мишээлд мэдээ илгээгээгүй.",
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C",
+      "polarity": "negative",
+      "modality": "asserted"
+    },
+    "order": "SRO",
+    "condition": "negated",
+    "familiar_predicate": false,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.247710125055164,
+            "prompt_tokens": 203,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.997565916739404,
+            "prompt_tokens": 1204,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6097807912155986,
+            "prompt_tokens": 548,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.6876047919504344,
+            "prompt_tokens": 170,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.39362545823678374,
+            "prompt_tokens": 140,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.47745887469500303,
+            "prompt_tokens": 154,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8506029169075191,
+            "prompt_tokens": 306,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5068876249715686,
+            "prompt_tokens": 242,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5927457911893725,
+            "prompt_tokens": 275,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8506029169075191,
+            "prompt_tokens": 306,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5068876249715686,
+            "prompt_tokens": 242,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5927457911893725,
+            "prompt_tokens": 275,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.2789467498660088,
+            "prompt_tokens": 1021,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.6624342920258641,
+            "prompt_tokens": 826,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7496039159595966,
+            "prompt_tokens": 863,
+            "output_tokens": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-5-2",
+    "sentence": "Амар Эрдэнэд гэрчилгээ өгсөн байж магадгүй.",
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C",
+      "polarity": "positive",
+      "modality": "possible"
+    },
+    "order": "SRO",
+    "condition": "possible_affirmed",
+    "familiar_predicate": true,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.1889653750695288,
+            "prompt_tokens": 211,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.977768999990076,
+            "prompt_tokens": 1212,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.606515500228852,
+            "prompt_tokens": 556,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.7402967498637736,
+            "prompt_tokens": 178,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.4511044160462916,
+            "prompt_tokens": 148,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.512796042021364,
+            "prompt_tokens": 162,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8530777082778513,
+            "prompt_tokens": 314,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.505403040908277,
+            "prompt_tokens": 250,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.566369540989399,
+            "prompt_tokens": 283,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8530777082778513,
+            "prompt_tokens": 314,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.505403040908277,
+            "prompt_tokens": 250,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.566369540989399,
+            "prompt_tokens": 283,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.3044962091371417,
+            "prompt_tokens": 1029,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.7434775829315186,
+            "prompt_tokens": 834,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7486628331243992,
+            "prompt_tokens": 871,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-6-3",
+    "sentence": "Солонго Отгонд хүснэгт илгээгээгүй байж магадгүй.",
+    "gold": {
+      "agent": "A",
+      "recipient": "B",
+      "theme": "C",
+      "polarity": "negative",
+      "modality": "possible"
+    },
+    "order": "SRO",
+    "condition": "possible_negated",
+    "familiar_predicate": false,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.2341486252844334,
+            "prompt_tokens": 214,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.0233119167387486,
+            "prompt_tokens": 1215,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6392401671037078,
+            "prompt_tokens": 559,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 0
+        },
+        "calls": [
+          {
+            "seconds": 0.8140407502651215,
+            "prompt_tokens": 181,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.4568498753942549,
+            "prompt_tokens": 151,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.525124707724899,
+            "prompt_tokens": 165,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8573899162001908,
+            "prompt_tokens": 317,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.542939041275531,
+            "prompt_tokens": 253,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5803857906721532,
+            "prompt_tokens": 286,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8573899162001908,
+            "prompt_tokens": 317,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.542939041275531,
+            "prompt_tokens": 253,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5803857906721532,
+            "prompt_tokens": 286,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.309744957834482,
+            "prompt_tokens": 1032,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.6749624577350914,
+            "prompt_tokens": 837,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7635990832932293,
+            "prompt_tokens": 874,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-6-4",
+    "sentence": "Төгөлдөрт Мишээл мэдээ үзүүлсэн.",
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C",
+      "polarity": "positive",
+      "modality": "asserted"
+    },
+    "order": "RSO",
+    "condition": "affirmed",
+    "familiar_predicate": false,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.2272889581508934,
+            "prompt_tokens": 212,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.031791999936104,
+            "prompt_tokens": 1213,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "B",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6499647912569344,
+            "prompt_tokens": 557,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.7554990840144455,
+            "prompt_tokens": 179,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.46707974979653955,
+            "prompt_tokens": 149,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5304088750854135,
+            "prompt_tokens": 163,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8488810826092958,
+            "prompt_tokens": 315,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5097670420072973,
+            "prompt_tokens": 251,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5918962080031633,
+            "prompt_tokens": 284,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8488810826092958,
+            "prompt_tokens": 315,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5097670420072973,
+            "prompt_tokens": 251,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5918962080031633,
+            "prompt_tokens": 284,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.293702334165573,
+            "prompt_tokens": 1030,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.669629457872361,
+            "prompt_tokens": 835,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7558114579878747,
+            "prompt_tokens": 872,
+            "output_tokens": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-5-5",
+    "sentence": "Уянгад Баясгалан захиа явуулаагүй.",
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C",
+      "polarity": "negative",
+      "modality": "asserted"
+    },
+    "order": "RSO",
+    "condition": "negated",
+    "familiar_predicate": true,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.213501499965787,
+            "prompt_tokens": 196,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.02419124962762,
+            "prompt_tokens": 1197,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6341807921417058,
+            "prompt_tokens": 541,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.6702021667733788,
+            "prompt_tokens": 163,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.44425525004044175,
+            "prompt_tokens": 133,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.47858829190954566,
+            "prompt_tokens": 147,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8493246249854565,
+            "prompt_tokens": 299,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5060637081041932,
+            "prompt_tokens": 235,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5976185421459377,
+            "prompt_tokens": 268,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8493246249854565,
+            "prompt_tokens": 299,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5060637081041932,
+            "prompt_tokens": 235,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5976185421459377,
+            "prompt_tokens": 268,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.346204624976963,
+            "prompt_tokens": 1014,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.7308077923953533,
+            "prompt_tokens": 819,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7702349158935249,
+            "prompt_tokens": 856,
+            "output_tokens": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-6-6",
+    "sentence": "Отгонд Төгөлдөр хүснэгт үзүүлсэн байж магадгүй.",
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C",
+      "polarity": "positive",
+      "modality": "possible"
+    },
+    "order": "RSO",
+    "condition": "possible_affirmed",
+    "familiar_predicate": false,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.2756923749111593,
+            "prompt_tokens": 219,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.13203495927155,
+            "prompt_tokens": 1220,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.7307830001227558,
+            "prompt_tokens": 564,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8138242498971522,
+            "prompt_tokens": 186,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.48219479201361537,
+            "prompt_tokens": 156,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5115844160318375,
+            "prompt_tokens": 170,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8805442918092012,
+            "prompt_tokens": 322,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5194367081858218,
+            "prompt_tokens": 258,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5875869169831276,
+            "prompt_tokens": 291,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8805442918092012,
+            "prompt_tokens": 322,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5194367081858218,
+            "prompt_tokens": 258,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5875869169831276,
+            "prompt_tokens": 291,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.358515167143196,
+            "prompt_tokens": 1037,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.728273916989565,
+            "prompt_tokens": 842,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7841307912021875,
+            "prompt_tokens": 879,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-5-7",
+    "sentence": "Эрдэнэд Баясгалан захиа явуулаагүй байж магадгүй.",
+    "gold": {
+      "agent": "B",
+      "recipient": "A",
+      "theme": "C",
+      "polarity": "negative",
+      "modality": "possible"
+    },
+    "order": "RSO",
+    "condition": "possible_negated",
+    "familiar_predicate": true,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.2361967917531729,
+            "prompt_tokens": 211,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.2084176251664758,
+            "prompt_tokens": 1212,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6780771249905229,
+            "prompt_tokens": 556,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.7847991669550538,
+            "prompt_tokens": 178,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.46196499979123473,
+            "prompt_tokens": 148,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5199459581635892,
+            "prompt_tokens": 162,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8709705001674592,
+            "prompt_tokens": 314,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5178239168599248,
+            "prompt_tokens": 250,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5763750406913459,
+            "prompt_tokens": 283,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8709705001674592,
+            "prompt_tokens": 314,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5178239168599248,
+            "prompt_tokens": 250,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5763750406913459,
+            "prompt_tokens": 283,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.332186291925609,
+            "prompt_tokens": 1029,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.7235279167070985,
+            "prompt_tokens": 834,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.795286166947335,
+            "prompt_tokens": 871,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-5-8",
+    "sentence": "Тэмдэглэлийг Эрдэнэ Баясгаланд өгсөн.",
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A",
+      "polarity": "positive",
+      "modality": "asserted"
+    },
+    "order": "OSR",
+    "condition": "affirmed",
+    "familiar_predicate": true,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.2622453337535262,
+            "prompt_tokens": 212,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "B",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.04503066604957,
+            "prompt_tokens": 1213,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "B",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6378146251663566,
+            "prompt_tokens": 557,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.7531543341465294,
+            "prompt_tokens": 179,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.4630107907578349,
+            "prompt_tokens": 149,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5343032078817487,
+            "prompt_tokens": 163,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8560930830426514,
+            "prompt_tokens": 315,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5116678751073778,
+            "prompt_tokens": 251,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.6021529999561608,
+            "prompt_tokens": 284,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8560930830426514,
+            "prompt_tokens": 315,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5116678751073778,
+            "prompt_tokens": 251,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.6021529999561608,
+            "prompt_tokens": 284,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.310624749865383,
+            "prompt_tokens": 1030,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.6907544578425586,
+            "prompt_tokens": 835,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.7728981673717499,
+            "prompt_tokens": 872,
+            "output_tokens": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-6-9",
+    "sentence": "Мэдээг Отгон Төгөлдөрт илгээгээгүй.",
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A",
+      "polarity": "negative",
+      "modality": "asserted"
+    },
+    "order": "OSR",
+    "condition": "negated",
+    "familiar_predicate": false,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.238874833099544,
+            "prompt_tokens": 211,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.0467019169591367,
+            "prompt_tokens": 1212,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "asserted",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6460157078690827,
+            "prompt_tokens": 556,
+            "output_tokens": 41
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.7965806252323091,
+            "prompt_tokens": 178,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.45353091694414616,
+            "prompt_tokens": 148,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5335285421460867,
+            "prompt_tokens": 162,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8693374167196453,
+            "prompt_tokens": 314,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.52480333391577,
+            "prompt_tokens": 250,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.6023824168369174,
+            "prompt_tokens": 283,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8693374167196453,
+            "prompt_tokens": 314,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.52480333391577,
+            "prompt_tokens": 250,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.6023824168369174,
+            "prompt_tokens": 283,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 0
+        },
+        "calls": [
+          {
+            "seconds": 2.319497250020504,
+            "prompt_tokens": 1029,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.7879974585957825,
+            "prompt_tokens": 834,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.920859791804105,
+            "prompt_tokens": 871,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-5-10",
+    "sentence": "Гэрчилгээг Баясгалан Амарт өгсөн байж магадгүй.",
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A",
+      "polarity": "positive",
+      "modality": "possible"
+    },
+    "order": "OSR",
+    "condition": "possible_affirmed",
+    "familiar_predicate": true,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.3126849588006735,
+            "prompt_tokens": 213,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "B",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.1230264171026647,
+            "prompt_tokens": 1214,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "B",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "C",
+          "theme": "A"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.742108792066574,
+            "prompt_tokens": 558,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.8475280841812491,
+            "prompt_tokens": 180,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.48318020813167095,
+            "prompt_tokens": 150,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5285342088900506,
+            "prompt_tokens": 164,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.89606266701594,
+            "prompt_tokens": 316,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5238521252758801,
+            "prompt_tokens": 252,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5955510418862104,
+            "prompt_tokens": 285,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "B",
+          "recipient": "C",
+          "theme": "A",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 1,
+        "field_correct": {
+          "agent": 1,
+          "recipient": 1,
+          "theme": 1,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.89606266701594,
+            "prompt_tokens": 316,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5238521252758801,
+            "prompt_tokens": 252,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5955510418862104,
+            "prompt_tokens": 285,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "positive",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.352885500062257,
+            "prompt_tokens": 1031,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.7803898327983916,
+            "prompt_tokens": 836,
+            "output_tokens": 13
+          },
+          {
+            "seconds": 1.7833365411497653,
+            "prompt_tokens": 873,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "test-6-11",
+    "sentence": "Тайланг Солонго Мишээлд илгээгээгүй байж магадгүй.",
+    "gold": {
+      "agent": "B",
+      "recipient": "C",
+      "theme": "A",
+      "polarity": "negative",
+      "modality": "possible"
+    },
+    "order": "OSR",
+    "condition": "possible_negated",
+    "familiar_predicate": false,
+    "arms": {
+      "joint_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.259234166238457,
+            "prompt_tokens": 214,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_episodic": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "negative",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 3.060926207806915,
+            "prompt_tokens": 1215,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "joint_rules": {
+        "prediction": {
+          "agent": "A",
+          "modality": "possible",
+          "polarity": "positive",
+          "recipient": "B",
+          "theme": "C"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 0,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 1.6759767080657184,
+            "prompt_tokens": 559,
+            "output_tokens": 40
+          }
+        ]
+      },
+      "staged_no_memory": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "asserted"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 0
+        },
+        "calls": [
+          {
+            "seconds": 0.8236522078514099,
+            "prompt_tokens": 181,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.463618750218302,
+            "prompt_tokens": 151,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5589284170418978,
+            "prompt_tokens": 165,
+            "output_tokens": 12
+          }
+        ]
+      },
+      "staged_rules": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.9403470419347286,
+            "prompt_tokens": 317,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5257385829463601,
+            "prompt_tokens": 253,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5854726247489452,
+            "prompt_tokens": 286,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_revised": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 0.9403470419347286,
+            "prompt_tokens": 317,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 0.5257385829463601,
+            "prompt_tokens": 253,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 0.5854726247489452,
+            "prompt_tokens": 286,
+            "output_tokens": 11
+          }
+        ]
+      },
+      "staged_episodic_updated": {
+        "prediction": {
+          "agent": "A",
+          "recipient": "B",
+          "theme": "C",
+          "polarity": "negative",
+          "modality": "possible"
+        },
+        "valid": true,
+        "exact": 0,
+        "field_correct": {
+          "agent": 0,
+          "recipient": 0,
+          "theme": 0,
+          "polarity": 1,
+          "modality": 1
+        },
+        "calls": [
+          {
+            "seconds": 2.3674085829406977,
+            "prompt_tokens": 1032,
+            "output_tokens": 24
+          },
+          {
+            "seconds": 1.6990015832707286,
+            "prompt_tokens": 837,
+            "output_tokens": 11
+          },
+          {
+            "seconds": 1.8086314583197236,
+            "prompt_tokens": 874,
+            "output_tokens": 11
+          }
+        ]
+      }
+    }
+  }
+]
