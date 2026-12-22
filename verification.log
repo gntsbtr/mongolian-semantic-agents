@@ -1,0 +1,14 @@
+RESULT FILE HASHES PASS
+semantic PASS 84 recorded outcomes
+hybrid PASS 320 recorded outcomes
+revision PASS 144 recorded outcomes
+offline PASS 960 recomputed outcomes
+PASS: 840 pilot outcomes, 480 structured outcomes, 120 final outcomes, nested feedback and full offline confusion matrices
+AUDIT PASS 12 fold-seeds; 103680 predictions verified
+AUDIT PASS 36 task-fold-seeds; 69120 predictions
+AUDIT PASS 216 order-fold-seeds/budgets; 587520 recorded predictions (including repeated snapshots)
+AGENT SUMMARY AUDIT PASS 12480 recorded predictions; 8 live requests; no trained store provided
+SUMMARY AUDIT PASS 4 fold-seeds; 129024 prediction entries; 24 expected live calls (raw log not checked)
+AUDIT PASS 24 fold-seed-source-budget combinations; 172800 recorded predictions
+CROSS-CORPUS pilot exactly reproduced; source audit record matches
+ALL ARCHIVED RESULT CHECKS PASSED (not a fresh inference or training audit)

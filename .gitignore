@@ -3,3 +3,7 @@ __pycache__/
 runs/
 .venv*/
 .DS_Store
+**/data/
+**/montree_data/
+*.tbf
+*.npz

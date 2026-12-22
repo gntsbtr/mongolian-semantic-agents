@@ -1,4 +1,4 @@
-name: Verify recorded results
+name: Verify archived results
 on: [push, pull_request]
 jobs:
   audit:
@@ -8,4 +8,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python verify_results.py
+      - run: python verify_all.py

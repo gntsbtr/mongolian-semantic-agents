@@ -1,0 +1,137 @@
+{
+  "unimorph": {
+    "path": "data/unimorph/khk",
+    "sha256": "4ff606bbf23b8de81a6f6ec9aedab44136f38c11e45607130a328e1a2d388630",
+    "eligible_rows": 12510,
+    "ambiguous_words_removed": 0,
+    "counts": {
+      "INS": 2059,
+      "ABL": 2057,
+      "DAT": 2056,
+      "COM": 2059,
+      "ACC": 2059,
+      "GEN": 2057
+    }
+  },
+  "sigmorphon": {
+    "path": "data/sigmorphon/data/surprise/mon.word.train.tsv",
+    "sha256": "ae44f9eb8e87e437521d589dda67a585235ad63870ce29b402eda062ff02e672",
+    "eligible_rows": 15171,
+    "ambiguous_words_removed": 0,
+    "counts": {
+      "simple": 1283,
+      "complex": 13888
+    }
+  },
+  "montree": [
+    {
+      "genre": "literary",
+      "sha256": "3995aad9db44f5314404d491f9c66e378d91c2481a1c9347ae8bd40b3aa21618",
+      "trees": 1836,
+      "unique": 1805
+    },
+    {
+      "genre": "newspaper",
+      "sha256": "9b55b55d37f7197d9eb860fe8949596d325fbcabed60fa5e010682a83ef85702",
+      "trees": 1324,
+      "unique": 1321
+    },
+    {
+      "genre": "official",
+      "sha256": "63226d9dc97d50d4356ef2eac8efbd7cee5a7ca294075d8d5a520ac9303c93b2",
+      "trees": 213,
+      "unique": 208
+    },
+    {
+      "genre": "scientific",
+      "sha256": "74747f00343562faae0acea07583a1c2a2282de9698ea3e70fbac1fd1fa0fa69",
+      "trees": 2726,
+      "unique": 2444
+    }
+  ],
+  "source_word_overlap": 9862,
+  "source_classes": {
+    "case": [
+      "GEN",
+      "DAT",
+      "ACC",
+      "ABL",
+      "INS",
+      "COM"
+    ],
+    "segment": [
+      "simple",
+      "complex"
+    ]
+  },
+  "folds": {
+    "literary": {
+      "held_types": 6506,
+      "uni_overlap": 661,
+      "sig_overlap": 1254,
+      "uni_remaining": {
+        "INS": 1981,
+        "COM": 1964,
+        "ACC": 1942,
+        "DAT": 1912,
+        "ABL": 2003,
+        "GEN": 1884
+      },
+      "sig_remaining": {
+        "complex": 13052,
+        "simple": 865
+      }
+    },
+    "newspaper": {
+      "held_types": 7430,
+      "uni_overlap": 1069,
+      "sig_overlap": 1655,
+      "uni_remaining": {
+        "INS": 1932,
+        "ABL": 2004,
+        "DAT": 1877,
+        "COM": 1907,
+        "GEN": 1712,
+        "ACC": 1846
+      },
+      "sig_remaining": {
+        "complex": 12606,
+        "simple": 910
+      }
+    },
+    "official": {
+      "held_types": 1412,
+      "uni_overlap": 281,
+      "sig_overlap": 465,
+      "uni_remaining": {
+        "INS": 2032,
+        "ABL": 2047,
+        "DAT": 2001,
+        "COM": 2032,
+        "ACC": 1998,
+        "GEN": 1956
+      },
+      "sig_remaining": {
+        "simple": 1185,
+        "complex": 13521
+      }
+    },
+    "scientific": {
+      "held_types": 5876,
+      "uni_overlap": 777,
+      "sig_overlap": 1350,
+      "uni_remaining": {
+        "INS": 1980,
+        "ABL": 1995,
+        "COM": 1931,
+        "ACC": 1880,
+        "DAT": 1921,
+        "GEN": 1863
+      },
+      "sig_remaining": {
+        "complex": 12922,
+        "simple": 899
+      }
+    }
+  }
+}

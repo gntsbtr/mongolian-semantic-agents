@@ -1,0 +1,13 @@
+{
+  "unimorph": {
+    "repo": "unimorph/khk",
+    "commit": "c062afd9bf2dc36f54cc8f16efecfd97fc4a6b8c"
+  },
+  "sigmorphon": {
+    "repo": "sigmorphon/2022SegmentationST",
+    "commit": "ac161e1107e423577e922b05f8c43c6ebad6722a",
+    "eligible_candidates": [
+      "data/sigmorphon/data/surprise/mon.word.train.tsv"
+    ]
+  }
+}

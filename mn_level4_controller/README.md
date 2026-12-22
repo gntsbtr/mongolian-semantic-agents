@@ -1,0 +1,10 @@
+# Skill selection feasibility (offline)
+Diagnostic extension of the previous MonTree transfer screen. Rotates POS, phrase type and grammatical function as the new target task. The two other types are learned as frozen reusable source skills on separate 192-root pools. Each target has disjoint training and selection-validation roots; the entire test genre is held out. Each target trains with 4,16,64 examples per class on subset classes fixed beforehand; dev 16/class, test 30/class. Previous role test span IDs excluded (not necessarily all previous sentence roots); not an independent corpus. Source labels have additional cost. Predicted POS distributions are pooled over spans, phrase/role classifier predictions use the supplied span itself. Both source learners reuse the same raw features; no test annotations are passed in input. All classifiers are hashed-feature SGD models from level4.py. Compare raw, single skills, both, and validation-selected skill set. A candidate has to improve over raw by at least 2 pp on dev or raw is selected. Test oracle is a hindsight upper bound, not a deployable strategy. Selection pays additional labeled dev cost, not matched to target training data; the fixed methods do not benefit from it. This makes a selection failure especially informative. This is not a persistent autonomous learner nor an LLM agent.
+Original MonTree v3 corpus downloaded separately from https://doi.org/10.17632/7xpzh9fv8f.3. Requires numpy scipy scikit-learn. No LLM calls. Run:
+```sh
+python -u controller.py --data ~/Downloads/mn_real_corpus/montree_data --profile full
+python verify_controller.py runs/controller/summary.json
+```
+The full archived result includes the pilot seed; one seed, four genres, three target tasks. Full adds seeds 82 and 83. Some fits reach fixed iteration limits. Results should not justify pursuing this particular gate unless full results overturn the pilot pattern; do not tune repeatedly on these test data. No data redistribution.
+
+Consolidated V3 result: ../results/level4/selection_full.json (see root verification and limitations).
