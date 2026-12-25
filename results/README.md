@@ -1,2 +1,6 @@
 # Recorded evidence
 V2 records are preserved in semantic, revision, hybrid and real. Level4 and cross_corpus contain the user-uploaded results from December 22, 2026. No metrics were altered. The budget diagnostic is a retrospective local exhaustive search over the 28 terminal allocations for each genre; it is not a deployable policy. The agent_controller.jsonl belongs only to agent_live.json. The budget raw live logs and agent binary stores were not supplied; verify_all.py explicitly separates those limited summary audits. Cross-corpus pilot is contained exactly in the full run, not an independent confirmation. All tests reuse MonTree; repeated snapshots and feedback seeds are not independent observations. Data licenses are separate from the code license. Raw datasets and LLM weights are not included.
+
+V4 adds compressed user-run adaptive and planning archives in learning_control. The original JSON bytes are preserved and the planning source hash is audited. See learning_control/README.md for matching splits, annotation overhead and data terms.
+
+V5 adds the error-driven discovery result in learning_control; its proposals, validation gates and final held-out predictions are audited.

@@ -1,5 +1,5 @@
 """Offline recorded-evidence audit; not fresh model inference."""
-import sys, subprocess, json, statistics as S, hashlib
+import sys, subprocess, json, statistics as S, hashlib, gzip, shutil, tempfile
 from pathlib import Path
 from collections import Counter
 ROOT=Path(__file__).resolve().parent
@@ -51,5 +51,15 @@ def main():
     call('mn_level4_budget/verify.py','results/level4/budget_live.json','--summary-only')
     call('mn_cross_corpus/verify.py','results/cross_corpus/full.json')
     check_cross()
+    with tempfile.TemporaryDirectory(prefix="mn_v4_audit_") as tmp:
+        paths=[]
+        for name in ("adaptive_full","planning_full","discovery_full"):
+            dst=Path(tmp)/(name+".json")
+            with gzip.open(ROOT/"results"/"learning_control"/(name+".json.gz"),"rb") as src, dst.open("wb") as target:
+                shutil.copyfileobj(src,target)
+            paths.append(str(dst))
+        call("mn_adaptive_controller/verify.py",paths[0])
+        call("mn_skill_planning/verify_planning.py",paths[1],"--history",paths[0])
+        call("mn_skill_discovery/verify.py",paths[2])
     print('ALL ARCHIVED RESULT CHECKS PASSED (not a fresh inference or training audit)')
 if __name__=='__main__':main()
