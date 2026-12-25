@@ -1,7 +1,7 @@
 # Self-improving agents for low-resource Mongolian NLP
 
 **Structured skill acquisition, transfer, continual learning and learning control**  
-Consolidated research milestone (V5, 25 December 2026).
+
 
 This project studies when supervised experience improves a bounded agent. The agent stores learned statistical linguistic skills, reuses their predictions, and in the local prototype manages immutable versions and dependencies. Frozen Qwen3:4B is used in some earlier semantic studies and as an optional controller; it is not the linguistic predictor in the Level 4 or cross-corpus offline benchmarks. The V4 extensions learn allocation policies from historical validation feedback and compare greedy and remaining-budget planning. V5 investigates bounded error-driven discovery of auxiliary POS abstractions and transfer to phrase classification. The project is not a demonstration of unrestricted autonomous skill invention or LLM weight updates.
 
